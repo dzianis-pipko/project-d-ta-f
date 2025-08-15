@@ -1,0 +1,279 @@
+@mixin font-h1 {
+	//styleName: Heading/Desktop/H1;
+
+	font-size: 32px;
+	font-weight: 500;
+	line-height: 40px;
+	letter-spacing: 0.01em;
+
+}
+
+@mixin font-h2 {
+	//styleName: Heading/Desktop/H2;
+
+	font-size: 28px;
+	font-weight: 500;
+	line-height: 34px;
+	letter-spacing: 0em;
+
+}
+
+@mixin font-h2-mobile {
+	//styleName: H2 Mobile;
+
+	font-size: 21px;
+	font-weight: 500;
+	line-height: 28px;
+}
+
+@mixin font-h3 {
+	//styleName: Heading/Desktop/H3;
+
+	font-size: 28px;
+	font-weight: 400;
+	line-height: 34px;
+	letter-spacing: 0em;
+
+}
+
+@mixin font-h3-mobile {
+	//styleName: H3 Mobile;
+
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 28px;
+
+}
+
+@mixin font-h4 {
+	//styleName: Heading/Desktop/H4;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	letter-spacing: 0.04em;
+
+}
+
+@mixin font-link {
+	//styleName: Heading/Desktop/H4;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 22px;
+	letter-spacing: 0.0em;
+
+}
+
+@mixin font-button {
+	//styleName: Heading/Desktop/H4;
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-h4-mobile {
+	//styleName: H4 Mobile;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 22px;
+	letter-spacing: 0.04em;
+
+}
+
+@mixin font-h5 {
+	//styleName: Heading/Desktop/H5;
+
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-h5-mobile {
+	//styleName: H5 Mobile;
+
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-h6 {
+	//styleName: Heading/Desktop/H6;
+
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-h6-mobile {
+	//styleName: H6 Mobile;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+}
+
+@mixin font-body {
+	//styleName: Text/Body;
+
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	letter-spacing: 0em;
+
+}
+
+@mixin font-body-mobile {
+	//styleName: Body Mobile;
+
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 19px;
+}
+
+@mixin font-body2 {
+	//styleName: Text/Body 2;
+
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 18px;
+	letter-spacing: 0em;
+
+}
+
+@mixin font-body2-mobile {
+	//styleName: Body 2 Mobile;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 16px;
+}
+
+@mixin font-body3 {
+	//styleName: Text/Body 3;
+
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-body3-mobile {
+	//styleName: Body 3 Mobile;
+	font-size: 10px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-body4 {
+	//styleName: Text/Body 4;
+
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-body4-mobile {
+	//styleName: Body 4 Mobile;
+	font-size: 10px;
+	font-weight: 500;
+	line-height: 18px;
+	letter-spacing: 0.08em;
+
+}
+
+@mixin font-body5 {
+	//styleName: Text/Body 5;
+
+	font-size: 11px;
+	font-weight: 400;
+	line-height: 13px;
+	letter-spacing: 0.04em;
+
+}
+
+@mixin font-caption {
+	//styleName: Caption;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 18px;
+	letter-spacing: 0.04em;
+}
+
+@mixin font-caption-mobile {
+	//styleName: Caption Mobile;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 18px;
+	letter-spacing: 0.04em;
+}
+/*  */
+
+/* @mixin font-desktop-body {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+@mixin font-desktop-body-2 {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+@mixin font-desktop-body-3 {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+@mixin font-desktop-body-5 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+}
+
+@mixin font-desktop-body-6 {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+}
+
+@mixin font-desktop-h1 {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 40px;
+  letter-spacing: 0.01em;
+}
+
+@mixin font-desktop-h2 {
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 34px;
+}
+
+@mixin font-desktop-h4 {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0.04em;
+}
+
+@mixin font-desktop-caption {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.04em;
+} */

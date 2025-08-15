@@ -1,0 +1,110 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+@import 'src/styles/mixin';
+
+.containerFavorite {
+  position: absolute;
+  top: 18px;
+  right: 16px;
+  z-index: 999;
+  z-index: 0;
+  opacity: 0;
+  transition: all .2s ease-in;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  width: 100%;
+  cursor: pointer;
+
+  &:hover {
+    .image {
+      transform: scale(1.08);
+    }
+  }
+
+  .frame {
+    position: relative;
+    width: 100%;
+    height: 392px;
+    padding: 56px;
+    background: $gray95;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+
+    @media (max-width: 1023px) {
+      padding: 50px 16px;
+      height: 216px;
+    }
+
+    .badgeContainer {
+      position: absolute;
+      left: 16px;
+      top: 18px;
+    }
+
+    .image {
+      margin-top: 19px;
+      width: 288px;
+      max-width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: 0.4s;
+    }
+  }
+
+  .info {
+    display: flex;
+    flex-direction: column;
+
+    .artist {
+      @include font-h4;
+      color: $black;
+    }
+
+    .tokenName {
+      @include font-body2;
+      color: $darkGrey;
+      margin-bottom: 16px;
+    }
+
+    .tokenEditions {
+      color: $darkCharcoal;
+      @include font-body2;
+      margin-bottom: 4px;
+    }
+
+    .tokenPrice {
+      color: $darkGrey;
+      @include font-body3;
+
+      span {
+        color: $darkCharcoal;
+      }
+    }
+  }
+
+  @media screen and (max-width: 1023px) {
+    .containerFavorite {
+      opacity: 1;
+    }
+  }
+
+  &:hover {
+    .containerFavorite {
+      opacity: 1;
+    }
+  }
+
+  .containerFavoriteActive {
+    opacity: 1
+  }
+}
+
+.containerMod {
+  padding: 0;
+}

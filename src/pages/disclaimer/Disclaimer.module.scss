@@ -1,0 +1,235 @@
+
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.title {
+	font-size: 36px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: 40px; /* 111.111% */
+	letter-spacing: 0.36px;
+
+	@media (max-width: 1023px) {
+		font-size: 22px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: 28px; /* 127.273% */
+	}
+}
+
+.content {
+	width: 100%;
+
+	&__right {
+		width: 100%;
+		height: auto;
+		
+	}
+}
+
+.updatedContent {
+	p {
+		font-size: 14px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: 16px; /* 114.286% */
+		letter-spacing: 1.12px;
+		text-transform: uppercase;
+		color: $quicksilver;
+
+		@media (max-width: 1023px){
+			font-size: 10px;
+			font-style: normal;
+			font-weight: 500;
+			line-height: 18px; /* 180% */
+			text-transform: uppercase;
+		}
+	}
+}
+
+.contentTiny {
+	width: 100%;
+
+	h1,
+	// h2,
+	// h3,
+	// h4,
+	// h5,
+	h6 {
+		font-size: 24px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 28px; /* 116.667% */
+		color: $darkCharcoal;
+		margin-bottom: 64px;
+
+		@media(max-width: 1023px) {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 22px; /* 137.5% */
+			margin-bottom: 32px;
+		}
+
+		a {
+			text-decoration: underline;
+		}
+	}
+
+	h3 {
+		font-size: 24px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 28px;
+		color: $darkCharcoal;
+
+		@media(max-width: 1023px) {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 22px; /* 137.5% */
+			color: $darkCharcoal;
+		}
+
+		a {
+			text-decoration: underline;
+		}
+
+	}
+	h4 {
+		font-size: 18px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 22px; /* 122.222% */
+		color: $darkCharcoal;
+
+		@media(max-width: 1023px) {
+			font-size: 14px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 18px; /* 128.571% */
+			color: $darkCharcoal;
+		}
+
+		a {
+			text-decoration: underline;
+		}
+
+	}
+
+	p {
+		font-size: 24px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 28px;
+		color: $darkCharcoal;
+		margin-bottom: 10px;
+
+		@media(max-width: 1023px) {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 22px; /* 137.5% */
+			color: $darkCharcoal;
+		}
+
+		a {
+			text-decoration: underline;
+		}
+
+	}
+
+	a {
+		text-decoration: underline;
+	}
+
+	ul {
+		list-style: initial;
+		list-style-type: disc;
+		padding: initial;
+		// list-style-position: inside;
+		margin-left: 30px;
+
+		li {
+			font-size: 24px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 28px;
+			color: $darkCharcoal;
+			text-transform: initial;
+			letter-spacing: normal;
+
+			word-break: break-word; 
+			overflow-wrap: break-word; 
+			white-space: normal; 
+
+			p {
+				font-size: 24px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 28px;
+				color: $darkCharcoal;
+				display: inline;
+
+
+				@media(max-width: 1023px) {
+					font-size: 16px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 22px; /* 137.5% */
+					color: $darkCharcoal;
+				}
+			}
+		}
+	}
+	ol {
+		// list-style-type: lower-roman;
+		margin-left: 20px;
+		list-style-position: inside;
+		// counter-reset: romanSubItem;
+		list-style: none;
+
+		li {
+			// counter-increment: romanSubItem;
+			margin-bottom: 5px;
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 22px; /* 122.222% */
+
+			word-break: break-word; // Позволяет переносить длинные слова
+			overflow-wrap: break-word; // Для совместимости
+			white-space: normal; // Разрешает перенос строк, если текст не помещается
+
+
+			@media(max-width: 1023px) {
+				font-size: 14px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 18px; /* 128.571% */
+				margin-bottom: 0px;
+			}
+
+			// &::marker {
+			// 	content: counters(romanSubItem, ".") " ";
+			// 	font-size: 18px;
+			// 	font-style: normal;
+			// 	font-weight: 400;
+			// 	line-height: 22px; /* 122.222% */
+
+			// 	@media(max-width: 1023px) {
+			// 		font-size: 14px;
+			// 		font-style: normal;
+			// 		font-weight: 400;
+			// 		line-height: 18px; /* 128.571% */
+			// 	}
+			// }
+
+			// &::before {
+			// 	content: '';
+			// 	display: none;
+			// }
+		}
+	}
+}

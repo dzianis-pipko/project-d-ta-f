@@ -1,0 +1,37 @@
+@import 'src/styles/colors';
+
+.container {
+	display: flex;
+	align-items: center;
+	height: fit-content;
+
+	gap: 24px;
+
+	a {
+		width: 24px;
+		height: 24px;
+
+		&:hover {
+			color: $red;
+		}
+	}
+
+	&.small {
+		a {
+			width: 16px;
+			height: 16px;
+		}
+
+		gap: 16px;
+
+		svg {
+			transform: scale(1)
+		}
+	}
+
+	svg {
+		transform: scale(1.5);
+		transform-origin: left top;
+	}
+
+}

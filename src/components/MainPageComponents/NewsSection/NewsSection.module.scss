@@ -1,0 +1,213 @@
+@import 'src/styles/colors';
+@import 'src/styles/mixin';
+@import 'src/styles/fonts';
+
+.container {
+	padding-top: 128px;
+	width: 100%;
+
+	@media (max-width: 1023px) {
+		padding-top: 48px;
+	}
+
+	.header {
+		display: flex;
+		justify-content: space-between;
+		margin-bottom: 32px;
+
+		@media (max-width: 1023px) {
+			margin-bottom: 16px;
+		}
+
+		.title {
+			@include font-h6;
+			color: $darkCharcoal;
+			text-transform: uppercase;
+			font-size: 16px;
+			letter-spacing: 0.08rem;
+			line-height: 18px;
+
+			@media (max-width: 1023px) {
+				@include font-h6-mobile
+			}
+		}
+	}
+
+	.content {
+		display: flex;
+
+		@media (max-width: 1023px) {
+			flex-direction: column;
+		}
+	}
+
+	.left {
+		padding-right: 52px;
+		width: 57%;
+		border-right: 1px solid $gainsboro;
+
+		@media (max-width: 1023px) {
+			width: 100%;
+			border-right: none;
+			border-bottom: 1px solid $gainsboro;
+			padding: 0 0 24px;
+		}
+
+		.frame {
+			cursor: pointer;
+			background-color: $gray95;
+			padding: 85px 56px;
+			margin-bottom: 24px;
+
+			@media (max-width: 1023px) {
+				padding: 85px 56px;
+				margin-bottom: 16px;
+			}
+
+			img {
+				width: 100%;
+				max-width: 100%;
+				height: 100%;
+				object-fit: contain;
+			}
+		}
+
+		.title {
+			cursor: pointer;
+			padding: 0 5px;
+			@include font-h3;
+			margin-bottom: 16px;
+			display: block;
+			font-size: 30px;
+
+			@media (max-width: 1023px) {
+				@include font-h3-mobile;
+				padding: 0;
+			}
+		}
+
+		.text {
+			padding: 0 5px;
+			@include font-body;
+			color: $darkGrey;
+			margin-bottom: 32px;
+			font-size: 18px;
+
+			@media (max-width: 1023px) {
+				padding: 0;
+				@include font-body2-mobile;
+				margin-bottom: 16px;
+			}
+		}
+
+		.date {
+			padding: 0 5px;
+			@include font-caption;
+			color: #A0A0A0;
+			font-size: 16px;
+
+			@media (max-width: 1023px) {
+				padding: 0;
+			}
+		}
+	}
+
+	.right {
+		width: 43%;
+		padding-left: 52px;
+		@media (max-width: 1023px) {
+			width: 100%;
+			border: none;
+			padding: 16px 0 0;
+		}
+
+		.newsItem {
+			display: flex;
+			padding-top: 32px;
+			padding-bottom: 32px;
+			border-bottom: 1px solid $gainsboro;
+			width: 100%;
+			cursor: pointer;
+
+			&:first-of-type {
+				padding-top: 8px;
+			}
+
+			&:last-of-type {
+				border-bottom: none;
+			}
+
+			@media (hover: hover) and (pointer: fine) {
+				&:hover {
+					.content {
+						opacity: 0.7;
+					}
+				}
+			}
+
+			img {
+				cursor: pointer;
+				margin-left: 12px;
+				width: 93px;
+				height: 93px;
+				object-fit: cover;
+			}
+
+			.content {
+				display: flex;
+				flex-direction: column;
+				gap: 8px;
+				margin-right: auto;
+
+				.tags {
+					color: $quicksilver;
+					@include font-body4;
+					display: flex;
+					text-transform: uppercase;
+					font-size: 14px;
+
+					@media (max-width: 1023px) {
+						@include font-body4-mobile;
+					}
+				}
+
+				.date {
+					@include font-caption;
+					color: $quicksilver;
+					font-size: 16px;
+
+					@media (max-width: 1023px) {
+						@include font-caption-mobile;
+					}
+				}
+
+				.title {
+					cursor: pointer;
+					@include font-h4;
+					color: $black;
+					font-size: 20px;
+
+					@media (max-width: 1023px) {
+						@include font-h4-mobile;
+					}
+				}
+			}
+		}
+	}
+}
+
+.button {
+	padding: 6px 16px !important;
+	border-radius: 100px;
+	background-color: $gray95;
+	color: $black;
+	font-size: 11px;
+	font-weight: 500;
+	letter-spacing: 4%;
+  
+	&:hover {
+		color: $white;
+		background-color: $black;
+	}
+  }
+  

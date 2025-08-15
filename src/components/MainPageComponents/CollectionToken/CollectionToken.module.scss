@@ -1,0 +1,291 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+@import 'src/styles/mixin';
+
+.containerFavorite {
+  position: absolute;
+  top: 18px;
+  right: 16px;
+  z-index: 999;
+  z-index: 0;
+  opacity: 0;
+  transition: all .2s ease-in;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  width: 100%;
+  cursor: pointer;
+
+  &:hover {
+    .image {
+      transform: scale(1.08);
+    }
+  }
+
+  .containerBadgeContainer {
+    display: flex;
+    align-self: flex-start;
+    border: 1px solid $gainsboro;
+    border-radius: 100px;
+    height: auto;
+    margin-right: 64px;
+
+    span {
+      white-space: nowrap;
+    }
+  }
+
+  .frame {
+    position: relative;
+    width: 100%;
+    height: 392px;
+    padding: 56px;
+    background: $gray95;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+
+    @media (max-width: 1023px) {
+      padding: 50px 16px;
+      height: 216px;
+    }
+
+    .badgeContainer {
+      position: absolute;
+      left: 16px;
+      top: 18px;
+    }
+
+    .image {
+      margin-top: 19px;
+      width: 288px;
+      max-width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: 0.4s;
+    }
+  }
+
+  .info {
+    // display: flex;
+    // flex-direction: column;
+
+    .infoWrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .infoBadgeContainer {
+      // position: absolute;
+      // left: 16px;
+      // top: 16px;
+      display: flex;
+      align-self: flex-start;
+      border: 1px solid $gainsboro;
+      border-radius: 100px;
+      height: auto;
+      margin-bottom: 32px;
+
+      span {
+        white-space: nowrap;
+      }
+    }
+
+    .artist {
+      @include font-h4;
+      color: $black;
+      font-size: 20px;
+      line-height: 26px;
+    }
+
+    .tokenName {
+      @include font-body2;
+      color: $darkGrey;
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+
+    .tokenEditions {
+      color: $darkCharcoal;
+      @include font-body2;
+      margin-bottom: 4px;
+    }
+
+    .tokenPrice {
+      display: flex;
+      align-items: center;
+
+      @include font-h6;
+      font-size: 16px;
+      line-height: 18px;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      gap: 4px;
+
+      span {
+        color: $darkCharcoal;
+      }
+    }
+  }
+
+  // modify list
+  &.containerModLine {
+    flex-direction: row;
+    height: 600px;
+
+    @media (max-width: 1280px) {
+      height: 400px;
+    }
+
+    @media (max-width: 1023px) {
+      flex-direction: column;
+      height: 464px;
+    }
+
+    .frame {
+      height: 100%;
+      margin-bottom: 0px;
+
+      @media (max-width: 1023px) {
+        height: 382px;
+      }
+
+      .image {
+        width: 100%;
+        margin-top: 0px;
+      }
+    }
+
+    .info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-left: 64px;
+      width: 416px;
+      min-width: 416px;
+
+      @media(max-width: 1280px) {
+        margin-left: 32px;
+      }
+
+      @media (max-width: 1023px) {
+        margin-left: 0px;
+        margin-top: 16px;
+        width: 100%;
+        min-width: 100%;
+
+      }
+
+      .infoWrap {}
+
+
+      .infoDate {
+        @include font-h6;
+        line-height: 0em;
+        color: $quicksilver;
+        margin-bottom: 16px;
+      }
+
+      .artist {
+        @include font-h2;
+        color: $black;
+        font-size: 30px;
+        margin-bottom: 4px;
+
+        @media (max-width: 1023px) {
+          @include font-h4-mobile;
+          line-height: 18px;
+          letter-spacing: 0.56px;
+        }
+      }
+
+      .tokenName {
+        @include font-h3-mobile;
+        color: $darkGrey;
+        margin-bottom: 16px;
+        line-height: 28px;
+        letter-spacing: 0.04em;
+
+        @media (max-width: 1023px) {
+          @include font-body2-mobile;
+          line-height: 14px;
+        }
+      }
+
+      .tokenEditions {
+        color: $darkCharcoal;
+        @include font-body2;
+        margin-bottom: 4px;
+      }
+
+      .tokenPrice {
+        display: flex;
+        align-items: center;
+        color: $darkGrey;
+        @include font-body3;
+        font-weight: 500;
+        font-size: 16px;
+        letter-spacing: 0.8px;
+        gap: 4px;
+        line-height: 18px;  
+
+        @media (max-width: 1023px) {
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 18px;
+          letter-spacing: 0.44px;
+        }
+
+        span {
+          color: $darkCharcoal;
+        }
+      }
+
+      .infoDescription {
+        margin-top: 64px;
+        @include font-link;
+        line-height: 22px;
+        color: $darkGrey;
+
+        &.infoDescriptionMenuOpen {
+          margin-top: 25px;
+        }
+      }
+
+      .infoButton {
+        width: 100%;
+      }
+    }
+
+    &.containerModIsMenu {
+      height: 400px;
+      // background-color: red;
+    }
+  }
+
+  // modify list
+
+  @media screen and (max-width: 1023px) {
+    .containerFavorite {
+      opacity: 1;
+    }
+  }
+
+  &:hover {
+    .containerFavorite {
+      opacity: 1;
+    }
+  }
+
+  .containerFavoriteActive {
+    opacity: 1
+  }
+}
+
+.containerMod {
+  padding: 0;
+}

@@ -1,0 +1,55 @@
+.collectedContainer {
+	.collectedTitle {
+		font-size: 58px;
+		line-height: 65px;
+		font-family: "Romana BT";
+		display: flex;
+		margin-bottom: 32px;
+		@media (max-width: 1023px) {
+			font-size: 38px;
+			line-height: 46px;
+			margin-bottom: 24px;
+		}
+
+		.count {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			padding-top: 2px;
+			font-size: 21px;
+			border: 2px solid #000000;
+			border-radius: 100px;
+			line-height: 21px;
+			height: 29px;
+			min-width: 29px;
+
+			@media (max-width: 1023px) {
+				font-size: 16px;
+				line-height: 19px;
+				height: 26px;
+				min-width: 22px;
+			}
+		}
+	}
+
+	.addNftContainer {
+		height: 300px;
+		width: 100%;
+		max-width: 500px;
+		background: #e9e9e9;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+
+		.addNftText {
+			margin-top: 13px;
+			font-weight: 400;
+			font-size: 20px;
+			line-height: 26px;
+			text-align: center;
+			white-space: pre-line;
+		}
+	}
+}

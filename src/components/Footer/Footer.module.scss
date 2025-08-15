@@ -1,0 +1,147 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.container {
+  padding-top: 128px;
+  padding-bottom: 80px;
+  width: 100%;
+  background: $white;
+  color: $black;
+
+  @media (max-width: 1023px) {
+    padding-top: 80px;
+    padding-bottom: 32px;
+  }
+
+  .sectionTitle {
+    font-size: 39px;
+    line-height: 46px;
+    white-space: pre-line;
+    color: $black;
+
+    @media (max-width: 1023px) {
+      font-size: 24px;
+      line-height: 28px;
+    }
+  }
+
+  .footerTOS {
+    display: flex;
+    flex-direction: column;
+
+    .footerDescription {
+      font-size: 15px;
+      line-height: 18px;
+      white-space: pre-line;
+      color: #8d9398;
+      margin-bottom: 16px;
+    }
+
+    svg {
+      width: 88px;
+    }
+
+    a {
+      cursor: pointer;
+      margin-bottom: 9px;
+      font-size: 15px;
+      line-height: 18px;
+      color: #8d9398;
+    }
+  }
+
+  .title {
+    text-transform: uppercase;
+    color: $quicksilver;
+    @include font-body4;
+    margin-bottom: 16px;
+    display: block;
+    font-size: 14px;
+    line-height: 16px;
+
+    @media (max-width: 1023px) {
+      @include font-body4-mobile;
+    }
+  }
+
+  .link {
+    display: block;
+    cursor: pointer;
+    @include font-body;
+    color: $darkCharcoal;
+    margin-bottom: 8px;
+    font-size: 18px;
+    line-height: 22px;
+    white-space: nowrap;
+
+    @media (max-width: 1023px) {
+      font-size: 14px;
+      line-height: 21px;
+      margin-bottom: 4px;
+      @include font-body-mobile;
+    }
+
+    &:hover {
+      color: $quicksilver;
+    }
+  }
+
+  .copyright {
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 0.08em;
+    margin-right: 24px;
+
+    @media (max-width: 1023px) {
+      @include font-h6-mobile;
+    }
+  }
+
+  .copyrightLocation {
+    gap: 24px;
+    @include font-body2;
+    color: $quicksilver;
+
+    @media (max-width: 1023px) {
+      @include font-body2-mobile;
+    }
+
+    & > a {
+      margin-right: 24px;
+      font-size: 16px;
+
+      &:hover {
+        color: $darkCharcoal;
+      }
+    }
+  }
+
+  &.dark {
+    .link {
+      color: $darkCharcoal;
+    }
+  }
+
+  &.light {
+    color: $darkCharcoal;
+    background: $white;
+  }
+}
+
+.instaButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: $darkCharcoal;
+  @include font-body3;
+  /* 	border: 1px solid #D8D8D8 !important; */
+  font-size: 16px;
+
+  @media (max-width: 1023px) {
+    font-size: 11px;
+  }
+}
+
+.instaButton {
+}

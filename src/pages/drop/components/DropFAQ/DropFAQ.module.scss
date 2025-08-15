@@ -1,0 +1,31 @@
+.item {
+	border-top: 1px solid #DCDCDC;
+	padding-bottom: 19px;
+	@media (max-width: 1023px) {
+		font-size: 12px;
+		line-height: 16px;
+	}
+
+	.question {
+		padding-top: 19px;
+		font-size: 19px;
+		line-height: 24px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		cursor: pointer;
+
+		// prevent text  selection
+		-webkit-user-select: none; /* Safari */
+
+		@media (max-width: 1023px) {
+			font-size: 12px;
+			line-height: 24px;
+		}
+	}
+
+	.answer {
+		overflow: hidden;
+		transition: max-height 0.25s ease-in-out;
+	}
+}

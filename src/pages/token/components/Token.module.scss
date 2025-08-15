@@ -1,0 +1,327 @@
+@import 'src/styles/colors';
+
+.container {
+	background: #F9F9F9;
+}
+
+.leftContent {
+	width: 52%;
+
+	.mediaContainer {
+		position: sticky;
+		top: 100px;
+		width: 100%;
+
+		.media {
+			width: 100%;
+		}
+
+		@media (max-width: 1023px) {
+			position: initial;
+			top: initial;
+		}
+	}
+
+	@media (max-width: 1023px) {
+		position: relative;
+		left: -24px;
+
+		width: 100vw;
+		padding-right: 24px;
+		padding-bottom: 24px;
+		padding-left: 24px;
+
+		background: #FFFFFF;
+	}
+}
+
+.rightContent {
+	width: 48%;
+
+	.backButton {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+		width: fit-content;
+		padding: 2px 16px 2px 6px;
+
+		font-size: 18px;
+		line-height: 20px;
+
+		border: 1px solid #000000;
+		border-radius: 100px;
+
+		& > svg {
+			margin-right: 6px;
+		}
+	}
+
+	.tokenName {
+		margin-top: 16px;
+		margin-bottom: 24px;
+
+		font-family: "Romana BT", sans-serif;
+		font-size: 38px;
+		font-weight: 400;
+		line-height: 40px;
+
+		@media (max-width: 1023px) {
+			margin-top: 12px;
+			font-size: 24px;
+			line-height: 29px;
+		}
+	}
+
+	.details {
+		font-size: 19px;
+		line-height: 24px;
+		white-space: pre-line;
+
+		@media (max-width: 1023px) {
+			font-size: 12px;
+			line-height: 16px;
+		}
+	}
+
+	.link {
+		font-size: 19px;
+		line-height: 24px;
+		text-decoration: underline;
+
+		@media (max-width: 1023px) {
+			font-size: 12px;
+			line-height: 16px;
+		}
+	}
+
+	.buyNowButton {
+		font-size: 14px;
+		font-weight: 500;
+		font-style: normal;
+		line-height: 16px; /* 114.286% */
+		color: $white;
+		text-transform: uppercase;
+		letter-spacing: 1.12px;
+
+		&.soldOut {
+			background: #8D9398;
+		}
+
+		@media (max-width: 1023px){
+			font-size: 11px;
+			font-weight: 500;
+			font-style: normal;
+			line-height: 18px; /* 163.636% */
+			letter-spacing: 0.44px;
+		}
+	}
+
+	.card {
+		padding: 32px;
+		background: #FFFFFF;
+		border-radius: 24px;
+
+		.badge {
+			width: fit-content;
+			padding: 4px 16px;
+
+			font-size: 12px;
+			line-height: 20px;
+			text-transform: uppercase;
+
+			border-radius: 100px;
+		}
+
+	}
+
+	.text {
+		display: block;
+
+		margin-top: 24px;
+
+		font-size: 19px;
+		line-height: 24px;
+		white-space: pre-line;
+	}
+
+	.artistBadge {
+		display: flex;
+		gap: 4px;
+		align-items: center;
+		justify-content: center;
+
+		width: fit-content;
+		height: 36px;
+		margin-top: 32px;
+		padding-right: 8px;
+		padding-left: 12px;
+
+		font-size: 18px;
+		line-height: 20px;
+
+		background: #F1F1F1;
+		border-radius: 100px;
+
+		img {
+			width: 24px;
+			height: 24px;
+			border-radius: 50%;
+		}
+	}
+
+	.cardHeading {
+		font-size: 12px;
+		line-height: 20px;
+		text-transform: uppercase;
+
+	}
+
+	.cardPoint {
+		display: flex;
+		justify-content: space-between;
+
+		margin-bottom: 18px;
+		padding-bottom: 18px;
+
+		font-size: 19px;
+		line-height: 24px;
+
+		border-bottom: 1px solid #DCDCDC;
+
+		&:last-of-type {
+			margin-bottom: 0;
+			border-bottom: none;
+		}
+
+		.cardPointTitle {
+			font-weight: bold;
+		}
+
+		.contractAddress {
+			cursor: pointer;
+			border-bottom: 1px solid $black;
+
+			&:hover {
+				border-bottom: 1px solid transparent;
+			}
+		}
+
+		@media (max-width: 1023px) {
+			margin-bottom: 16px;
+			padding-bottom: 16px;
+			font-size: 16px;
+			line-height: 20px;
+		}
+	}
+
+	@media (max-width: 1023px) {
+		width: 100%;
+		padding-top: 24px;
+		background: #F5F5F7;
+	}
+}
+
+.modalWrapper {
+	position: fixed;
+	z-index: 1111;
+	inset: 0;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	background: rgba(255, 255, 255, 0.2);
+	backdrop-filter: blur(10px);
+}
+
+.modal {
+	position: relative;
+
+	width: 540px;
+	max-width: 100%;
+	margin: 24px;
+	padding: 66px 32px 32px;
+
+	text-align: center;
+
+	background: #FFFFFF;
+	border-radius: 24px;
+	box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+
+	.closeButton {
+		cursor: pointer;
+
+		position: absolute;
+		top: 16px;
+		right: 16px;
+
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+		width: 28px;
+		height: 28px;
+
+		background: #000000;
+		border-radius: 50%;
+
+		svg > path {
+			fill: #FFFFFF;
+		}
+	}
+
+	.modalHeading {
+		margin-bottom: 16px;
+		font-family: "Romana BT";
+		font-size: 32px;
+		line-height: 65px;
+
+		@media (max-width: 1023px) {
+			font-size: 24px;
+			line-height: 29px;
+		}
+	}
+
+	.modalText {
+		font-size: 21px;
+		line-height: 34px;
+		text-align: center;
+		letter-spacing: -0.02em;
+
+		@media (max-width: 1023px) {
+			font-size: 12px;
+			line-height: 16px;
+		}
+	}
+
+	.modalButton {
+		width: 100%;
+		margin-top: 0;
+		padding: 16px;
+
+		font-size: 18px;
+		font-weight: bold;
+		line-height: 20px;
+
+		border: 1px solid #000000;
+		border-radius: 100px;
+
+		&:first-of-type {
+			margin-top: 32px;
+			margin-bottom: 8px;
+			color: #FFFFFF;
+			background: #000000;
+
+			@media (max-width: 1023px) {
+				margin-top: 24px;
+			}
+		}
+	}
+
+	@media (max-width: 1023px) {
+		width: 100%;
+		padding: 40px 23px 26px;
+	}
+}
+

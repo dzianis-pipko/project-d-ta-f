@@ -1,0 +1,593 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+@import 'src/styles/mixin';
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    width: 100%;
+    cursor: pointer;
+    transition: all .2s ease-in;
+
+    .containerBadgeContainer {
+        display: flex;
+        align-self: flex-start;
+        border: 1px solid $gainsboro;
+        border-radius: 100px;
+        height: auto;
+        margin-right: 64px;
+
+        span {
+            white-space: nowrap;
+        }
+    }
+
+    .frame {
+        position: relative;
+        width: 100%;
+        height: 392px;
+        padding: 56px;
+        background: $gray95;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 16px;
+
+        @media (max-width: 1023px) {
+            padding: 50px 16px;
+            height: 216px;
+        }
+
+        .badgeContainer {
+            position: absolute;
+            left: 16px;
+            top: 18px;
+        }
+
+        .containerFavorite {
+            position: absolute;
+            top: 18px;
+            right: 16px;
+            z-index: 999;
+            z-index: 0;
+        }
+
+        .containerFavoriteActive {
+            z-index: 0;
+
+            svg {
+                fill: green;
+                transition: fill 0.3s ease;
+            }
+        }
+
+        .image {
+            margin-top: 19px;
+            width: 288px;
+            max-width: 100%;
+            // height: 100%;
+            object-fit: contain;
+            transition: 0.4s;
+            height: auto;
+            min-width: 100%;
+            max-height: 100%;
+        }
+    }
+
+    .info {
+        // display: flex;
+        // flex-direction: column;
+
+        .infoWrap {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .infoBadgeContainer {
+            // position: absolute;
+            // left: 16px;
+            // top: 16px;
+            display: flex;
+            align-self: flex-start;
+            border: 1px solid $gainsboro;
+            border-radius: 100px;
+            height: auto;
+            margin-bottom: 32px;
+
+            span {
+                white-space: nowrap;
+            }
+        }
+
+        .artist {
+            color: $black;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 26px;
+            /* 130% */
+            letter-spacing: 0.8px;
+
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 300px;
+
+            @media (max-width: 1023px) {
+                font-size: 11px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 18px;
+                /* 163.636% */
+                letter-spacing: 0.44px;
+            }
+
+        }
+
+        .artistCollectionGridMod {
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 14px;
+            /* 116.667% */
+        }
+
+        .artistCollectionLineMod {
+            font-size: 11px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 18px;
+            /* 163.636% */
+            letter-spacing: 0.44px;
+        }
+
+        .tokenName {
+            color: $darkGrey;
+            margin-bottom: 16px;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 18px;
+            /* 112.5% */
+
+            @media (max-width: 1023px) {
+                font-size: 11px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 14px;
+                /* 127.273% */
+            }
+
+        }
+
+        .tokenNameCollectionGridMod {
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 14px;
+            /* 116.667% */
+
+        }
+
+        .tokenNameCollectionLineMod {
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 14px;
+            /* 127.273% */
+        }
+
+        .tokenSignature {
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 140%;
+            /* 25.2px */
+            color: #333;
+            margin-bottom: 64px;
+        }
+
+        .contentsContainer {
+            display: flex;
+            justify-content: space-between;
+            gap: 32px;
+
+            @media (max-width: 1023px) {
+                gap: 8px;
+            }
+
+            .contentsTitle {
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 20px;
+                /* 125% */
+                letter-spacing: 0.64px;
+                color: $quicksilver;
+                text-transform: uppercase;
+
+                @media (max-width: 1023px) {
+                    font-size: 11px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 14px;
+                    /* 127.273% */
+                }
+            }
+
+            .contentsDesc {
+                text-align: right;
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 22px;
+                /* 122.222% */
+                color: $black;
+
+                @media (max-width: 1023px) {
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 18px;
+                    /* 128.571% */
+                }
+            }
+
+            .contentsDescDecor {
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 22px;
+                text-decoration-line: underline;
+
+                @media (max-width: 1023px) {
+                    font-size: 14px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 18px;
+                    text-decoration-line: underline;
+                }
+            }
+
+            .contentsDescContainer {
+                display: flex;
+                gap: 8px;
+                align-items: center;
+
+                .contentsDescCopyText {
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 22px;
+                    /* 122.222% */
+                    color: $black;
+
+                    @media (max-width: 1023px) {
+                        font-size: 14px;
+                        font-style: normal;
+                        font-weight: 400;
+                        line-height: 18px;
+                        /* 128.571% */
+                    }
+                }
+
+                .contentsDescCopyIcon {
+                    width: 16px;
+                    height: 16px;
+                    cursor: pointer;
+                }
+            }
+        }
+
+        .tokenEditions {
+            color: $darkCharcoal;
+            @include font-body2;
+            margin-bottom: 4px;
+        }
+
+        .tokenPrice {
+            display: flex;
+            align-items: center;
+            color: $darkGrey;
+            gap: 4px;
+            // margin-top: 100%;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 18px;
+            /* 112.5% */
+            letter-spacing: 1.28px;
+
+            @media (max-width: 1023px) {
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 14px;
+                /* 116.667% */
+            }
+
+            span {
+                color: $darkCharcoal;
+            }
+
+
+        }
+
+        .tokenPriceMod {
+            // height: 100%;
+            justify-content: flex-end;
+            margin-bottom: 8px;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 14px;
+            /* 116.667% */
+        }
+
+        .tokenPriceModMobile {
+            justify-content: flex-end;
+            margin-bottom: 0px;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 14px;
+            /* 116.667% */
+        }
+
+        .tokenPriceCollectionMod {
+            font-size: 11px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 18px;
+            /* 163.636% */
+            letter-spacing: 0.44px;
+        }
+
+        .viewCollectionButton {
+            opacity: 0;
+            transition: all .2s ease-in;
+        }
+
+        .viewCollectionButtonMod {
+            opacity: 1;
+        }
+
+        @media(max-width: 1200px) {
+            .viewCollectionButton {
+                opacity: 1;
+                transition: all .2s ease-in;
+            }
+        }
+    }
+
+    // modify list
+    &.containerModLine {
+        flex-direction: row;
+        height: 600px;
+        /*   height: 600px; */
+
+        @media (max-width: 1280px) {
+            // height: 400px;
+            /*      height: 400px; */
+            min-height: 400px;
+            height: 100%;
+        }
+
+        @media (max-width: 1023px) {
+            flex-direction: column;
+            // height: 464px;
+            min-height: 464px;
+            height: 100%;
+            /*     height: 464px; */
+        }
+
+        .frame {
+            height: 100%;
+            margin-bottom: 0px;
+
+            @media (max-width: 1023px) {
+                height: 382px;
+            }
+
+            .image {
+                width: 100%;
+                margin-top: 0px;
+                height: 100%;
+            }
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            margin-left: 64px;
+            width: 416px;
+            min-width: 416px;
+
+            @media(max-width: 1280px) {
+                margin-left: 32px;
+            }
+
+            @media (max-width: 1023px) {
+                margin-left: 0px;
+                margin-top: 16px;
+                width: 100%;
+                min-width: 100%;
+
+            }
+
+            .infoWrap {}
+
+
+            .infoDate {
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 18px;
+                /* 112.5% */
+                color: $quicksilver;
+                margin-bottom: 16px;
+            }
+
+            .artist {
+                font-size: 30px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 34px;
+                /* 113.333% */
+                color: $black;
+                margin-bottom: 4px;
+
+                @media (max-width: 1023px) {
+                    font-size: 11px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 18px;
+                    /* 163.636% */
+                    letter-spacing: 0.44px;
+                }
+            }
+
+            .tokenName {
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 26px;
+                /* 130% */
+                letter-spacing: 0.8px;
+
+                @media (max-width: 1023px) {
+                    font-size: 11px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 14px;
+                    /* 127.273% */
+                }
+            }
+
+            .tokenEditions {
+                color: $darkCharcoal;
+                @include font-body2;
+                margin-bottom: 4px;
+            }
+
+            .tokenPrice {
+                display: flex;
+                align-items: center;
+                color: #666;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 18px;
+                /* 112.5% */
+                letter-spacing: 1.28px;
+                gap: 4px;
+
+                @media (max-width: 1023px) {
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 14px;
+                    /* 116.667% */
+                }
+
+                span {
+                    color: $darkCharcoal;
+                }
+            }
+
+            .infoDescription {
+                margin-top: 64px;
+                @include font-link;
+                line-height: 22px;
+                color: $darkGrey;
+
+                &.infoDescriptionMenuOpen {
+                    margin-top: 25px;
+                }
+            }
+
+            .infoButton {
+                width: 100%;
+            }
+        }
+
+        &.containerModIsMenu {
+            height: 400px;
+            // background-color: red;
+        }
+    }
+
+    // modify list
+
+    .containerFavorite {
+        opacity: 0;
+        transition: all .2s ease-in;
+    }
+
+    @media screen and (max-width: 1023px) {
+        .containerFavorite {
+            opacity: 1;
+        }
+    }
+
+    &:hover {
+        .image {
+            transform: scale(1.08);
+        }
+
+        .viewCollectionButton {
+            opacity: 1;
+            transition: all .2s ease-in;
+        }
+
+        .containerFavorite {
+            opacity: 1;
+        }
+    }
+
+    .containerFavoriteActive {
+        opacity: 1
+    }
+}
+
+.containerMod {
+    padding: 0;
+}
+
+.infoButton {
+    margin-top: 24px;
+}
+
+.infoButtonMod {
+    margin-top: 24px;
+
+    @media(max-width: 1023px) {
+        margin-top: 8px;
+    }
+}
+
+.downloadButton {
+    margin-top: 24px;
+    gap: 10px;
+}
+
+.buttonText {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    /* 114.286% */
+    letter-spacing: 1.12px;
+    text-transform: uppercase;
+
+    @media(max-width: 1023px) {
+        font-size: 11px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 18px;
+        /* 163.636% */
+        letter-spacing: 0.44px;
+    }
+}

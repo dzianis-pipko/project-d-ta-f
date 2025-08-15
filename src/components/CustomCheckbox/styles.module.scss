@@ -1,0 +1,28 @@
+@import 'src/styles/colors';
+
+.box {
+  position: relative;
+
+  width: 16px;
+  height: 16px;
+
+  opacity: 0.9;
+  background-color: white;
+  border: 1px solid $darkGrey;
+  border-radius: 3px;
+
+
+  &_checked {
+    opacity: 1;
+    border-color: black;
+  }
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  color: $darkGrey;
+}

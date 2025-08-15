@@ -1,0 +1,23 @@
+.tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    line-height: 18px;
+    color: black;
+    border: 1px solid;
+    border-color: #D8D8D8;
+    user-select: none;
+
+    &:hover {
+        color: #A0A0A0;
+    }
+
+    &.selected {
+        background-color: #333333;
+        color:white ;
+        border-color: #333333;
+    }
+}

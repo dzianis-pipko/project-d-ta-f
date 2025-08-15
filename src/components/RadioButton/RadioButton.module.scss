@@ -1,0 +1,32 @@
+@import 'src/styles/colors';
+
+.container {
+  cursor: pointer;
+}
+
+.radio {
+  align-items: center;
+  justify-content: center;
+
+  width: 16px;
+  height: 16px;
+
+  border: 1px solid $gainsboro;
+  border-radius: 50%;
+}
+
+.checked {
+  border-color: $darkGrey;
+}
+
+.innerCircle {
+  width: 10px;
+  height: 10px;
+  background-color: $darkGrey;
+  border-radius: 50%;
+
+  @media (max-width: 1023px) {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}

@@ -1,0 +1,131 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.imgBlock {
+  width: 416px;
+  height: 400px;
+  background: $gray95;
+}
+
+.descriptionBlock {
+  width: 100%;
+  padding-bottom: 32px;
+  border-bottom: 1px solid $gray95;
+
+  &:last-of-type {
+    padding: 32px 0 0;
+    border: none;
+  }
+}
+
+.tokenName {
+  font-family: Soehne, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px;
+  color: $black;
+}
+
+.priceResult, .priceToken {
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 18px;
+  letter-spacing: 1.28px;
+
+  @media (max-width: 1023px) {
+    font-size: 11px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 18px;
+    letter-spacing: 0.44px;
+  }
+}
+
+.priceResult {
+  color: $darkCharcoal;
+}
+
+.priceToken {
+  color: $darkGrey;
+}
+
+.priceError {
+  font-family: Soehne, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $red;
+}
+
+.methodTitle {
+  padding-bottom: 8px;
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px; /* 112.5% */
+  text-transform: uppercase;
+  letter-spacing: 1.28px;
+}
+
+.methodText {
+  font-family: Soehne, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px;
+  color: $quicksilver;
+
+  &_cheked {
+    color: $black;
+  }
+}
+
+.checkboxBlock {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  &_singIn {
+    margin-top: 44px;
+  }
+
+  @media (max-width: 1030px) {
+    gap: 8px;
+    width: 100%;
+    margin-top: auto;
+  }
+}
+
+.checkbox {
+  @media (max-width: 1030px) {
+    transform-origin: center center;
+    transform: scale(0.75);
+  }
+}
+
+.checkboxText {
+  font-family: Soehne, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+  text-align: start;
+
+  @media (max-width: 1030px) {
+    font-size: 10px;
+    line-height: 14px;
+
+  }
+}
+
+.btn {
+  height: 42px;
+}

@@ -1,0 +1,50 @@
+@import 'src/styles/colors';
+@import "src/styles/mixin";
+@import "src/styles/fonts";
+
+.tooltipWrapper {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 0px; /* Расположим тултип снизу */
+  left: 50%;
+  max-width: 300px;
+  width: 300px;
+  transform: translateX(-50%);
+  background-color: $greyDarkLight;
+  padding: 8px;
+  border-radius: 4px;
+//   white-space: nowrap;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.contentWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.curatorialTitle {
+  font-weight: bold;
+}
+
+.tooltipIcon {
+  font-size: 18px;
+  color: #555;
+}

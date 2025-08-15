@@ -1,0 +1,61 @@
+@import 'src/styles/mixin';
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.container {
+	display: flex;
+	// gap: 32px;
+	gap: 32px;
+
+	@media(max-width: 1190px) {
+		// gap: 22px;
+		gap: 18px;
+	}
+
+	// @media(max-width: calc(1376px + 40px)) {
+	// 	gap: 18px;
+	// }
+
+	@media(max-width: 1030px) {
+		gap: 32px;
+	}
+
+	.button {
+		text-transform: uppercase;
+		display: flex;
+		align-items: flex-start;
+
+		@include font-h6;
+		font-size: 16px;
+		letter-spacing: 0.074em;
+
+		@media(max-width: 1190px) {
+			font-size: 14px;
+		}
+		// @media(max-width: calc(1376px + 40px)) {
+		// 	font-size: 14px;
+		// }
+
+		@media(max-width: 1030px) {
+			font-size: 16px;
+		}
+
+		&:hover {
+			color: #A0A0A0;
+		}
+	}
+
+	&.light {
+		.button {
+			color: $darkCharcoal;
+
+			&:hover {
+				color: $quicksilver;
+			}
+		}
+	}
+}
+
+.active {
+	color: #A0A0A0 !important;
+}

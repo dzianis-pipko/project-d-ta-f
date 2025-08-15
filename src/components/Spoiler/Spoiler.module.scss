@@ -1,0 +1,75 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.spoiler {
+}
+.spoilerHeader {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+
+  span {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 18px; /* 112.5% */
+    letter-spacing: 0em;
+    color: $darkGrey;
+    text-transform: uppercase;
+  }
+
+  .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    svg {
+      transition: all .3s ease-in-out;
+    }
+
+    &.expanded svg {
+      transform:  rotate(180deg);
+      transition: all .3s ease-in-out;
+    }
+  }
+}
+.spoilerHeaderItem {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+
+  span {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; /* 130% */
+    letter-spacing: 0.8px;
+    color: $black;
+    text-transform: none;
+  }
+
+  .traitWrap {
+    display: flex;
+    justify-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    span.traitCount {
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 24px; /* 112.5% */
+      color: #666;
+    }
+  }
+}
+.spoilerContent {
+  overflow: hidden;
+  .spoilerContentWrapChildren {
+    padding-top: 16px;
+  }
+
+  .spoilerContentWrapChildrenItem {
+    padding-top: 7px;
+  }
+}

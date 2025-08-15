@@ -1,0 +1,27 @@
+.notifyMeButton {
+	height: 36px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding-left: 16px;
+	padding-right: 8px;
+	gap: 8px;
+	border-radius: 100px;
+	white-space: nowrap;
+
+	border: 1px solid #000000;
+
+	&.dark {
+		background: #000000;
+		color: #FFFFFF;
+	}
+
+	&.light {
+		background: #FFFFFF;
+		color: #000000;
+	}
+
+	@media (max-width: 1023px) {
+		width: 100%;
+	}
+}

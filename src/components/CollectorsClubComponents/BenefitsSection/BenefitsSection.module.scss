@@ -1,0 +1,43 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+
+.container {
+	padding-top: 128px;
+	// padding-bottom: 128px;
+	width: 100%;
+
+	@media (max-width: 1023px) {
+		padding-top: 64px;
+		// padding-bottom: 64px;
+	}
+    // @media (max-width: 1200px) {
+    // }
+
+    // @media (max-width: 720px) {
+    // }
+
+    h4 {
+        @include font-h4;
+        font-size: 24px;
+        max-width: 612px;
+        margin-right: 20px;
+        line-height: 28px;
+
+        @media (max-width: 1023px){
+            @include font-h4;
+            line-height: 22px;
+            margin-right: 0px;
+        }
+    }
+
+    .stickyHeader {
+        position: sticky;
+        top: 100px;
+
+        @media (max-width: 1023px){
+            position: relative;
+            top: 0px;
+        }
+    }
+
+}

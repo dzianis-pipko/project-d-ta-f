@@ -1,0 +1,42 @@
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    @media screen and (max-width: 1023px) {
+        height: 30px;
+        font-size: 11px;
+        line-height: 18px;
+        letter-spacing: 0.04em;
+    }
+}
+
+.primary {
+    color: white;
+    background-color: #333333;
+
+    &:hover {
+        background-color: #D23C35;
+    }
+}
+
+.secondary {
+    color: #333333;
+    background-color: unset;
+    border: 1px solid;
+    border-color: #D8D8D8;
+
+    &:hover {
+        border-color: #D23C35;
+        color: #D23C35;
+    }
+}

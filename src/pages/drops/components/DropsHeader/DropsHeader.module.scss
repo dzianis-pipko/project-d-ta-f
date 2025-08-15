@@ -1,0 +1,71 @@
+@import "src/styles/colors";
+
+.container {
+	display: flex;
+}
+
+.title {
+	font-size: 288px;
+	line-height: 348px;
+	letter-spacing: -0.02em;
+	font-family: "Romana BT";
+
+	@media (max-width: 1023px) {
+		font-size: 48px;
+		line-height: 58px;
+	}
+}
+
+.count {
+	min-width: 72px;
+	font-size: 54px;
+	line-height: 63px;
+	border: 2px solid $black;
+	border-radius: 100px;
+	padding: 0 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: $black;
+	color: $white;
+	height: fit-content;
+	margin-top: 50px;
+
+	@media (max-width: 1023px) {
+		margin-top: 0;
+		min-width: 27px;
+		font-size: 16px;
+		line-height: 19px;
+		padding: 0 6px;
+	}
+}
+
+.description {
+	font-weight: 400;
+	font-size: 24px;
+	line-height: 34px;
+	color: #1d1d1f;
+	white-space: pre-line;
+	max-width: 740px;
+
+	@media (max-width: 810px) {
+		font-size: 17px;
+		line-height: 20px;
+		letter-spacing: -0.02em;
+	}
+}
+
+.video {
+	flex-shrink: 0;
+	width: 431px;
+	height: 431px;
+
+	@media (max-width: 1280px) {
+		display: none;
+	}
+
+	img {
+		width: 100%;
+		height: 100%;
+	}
+}

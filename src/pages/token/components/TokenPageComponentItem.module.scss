@@ -1,0 +1,317 @@
+@import 'src/styles/colors';
+@import "src/styles/mixin";
+@import "src/styles/fonts";
+
+.container {
+	background: #fff;
+}
+
+.leftContent {
+	width: 896px;
+	height: 732px;
+	padding: 86px 64px;
+	background-color: $greyDarkLight;
+
+	// @media (max-width: 1023px) {
+	// 	width: 100vw;
+	// 	background: #FFFFFF;
+	// 	padding-bottom: 24px;
+	// 	position: relative;
+	// 	left: -24px;
+	// 	padding-left: 24px;
+	// 	padding-right: 24px;
+	// }
+
+	// .mediaContainer {
+	// 	width: 100%;
+	// 	position: sticky;
+	// 	top: 100px;
+
+	// 	@media (max-width: 1023px) {
+	// 		position: initial;
+	// 		top: initial;
+	// 	}
+
+	// 	.media {
+	// 		width: 100%;
+	// 		height: auto;
+	// 		object-fit: contain;
+	// 		object-position: center;
+	// 	}
+	// }
+	// display: flex;
+	// flex-direction: column;
+	// max-width: 100%;
+	// width: 100%;
+	cursor: pointer;
+
+	&:hover {
+		.media {
+			transform: scale(1.08);
+		}
+	}
+
+	.frame {
+		position: relative;
+		width: 100%;
+		// height: 392px;
+		// padding: 56px;
+		// background: $gray95;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		// margin-bottom: 16px;
+
+		// @media (max-width: 1023px) {
+		// 	padding: 50px 16px;
+		// 	height: 216px;
+		// }
+
+		.badgeContainer {
+			position: absolute;
+			left: 16px;
+			top: 16px;
+		}
+
+		.media {
+			// margin-top: 19px;
+			width: 768px;
+			height: 560px;
+			max-width: 100%;
+			max-height: 100%;
+			object-fit: contain;
+			transition: 0.4s;
+		}
+	}
+}
+
+.rightContent {
+	width: auto;
+
+	@media (max-width: 1023px) {
+		width: 100%;
+		background: #F5F5F7;
+		padding-top: 24px;
+	}
+
+    .badgeContainer {
+
+	}
+
+	.titleContainer {
+		display: flex;
+		flex-direction: column;
+
+		.tokenDate {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 18px; /* 112.5% */
+
+			color: $quicksilver;
+			margin-bottom: 16px;
+		}
+		.tokenName {
+			font-size: 30px;
+			font-style: normal;
+			font-weight: 500;
+			line-height: 34px; /* 113.333% */
+
+			margin-bottom: 8px;
+		}
+		.tokenAuthor {
+			font-size: 20px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 26px; /* 130% */
+			letter-spacing: 0.8px;
+			color: $darkGrey;
+		}
+	}
+
+	.uniqueContainer {
+		.tokenUnique {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 500;
+			line-height: 18px; /* 112.5% */
+			letter-spacing: 1.28px;
+			color: $darkCharcoal;
+		}
+	}
+
+	.contentsContainer {
+		display: flex;
+		justify-content: space-between;
+		gap: 32px;
+
+		.contentsTitle {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 20px; /* 125% */
+			letter-spacing: 0.64px;
+			color: $quicksilver;
+			text-transform: uppercase;
+		}
+		.contentsDesc {
+			text-align: right;
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 22px; /* 122.222% */
+			
+
+		}
+		.contentsDescDecor {
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 22px;
+			text-decoration-line: underline;
+		}
+		.contentsDescContainer {
+			display: flex;
+			gap: 8px;
+			align-items: center;
+			.contentsDescCopyText {
+				font-size: 18px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 22px; /* 122.222% */
+			}
+			.contentsDescCopyIcon {
+				width: 16px;
+				height: 16px;
+				cursor: pointer;
+			}
+		}
+	}
+
+	.priceContainer {
+		width: 100%;
+		display: flex;
+		justify-content: flex-end;
+		gap: 8px;
+
+		.priceResult {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 500;
+			line-height: 18px; /* 112.5% */
+			letter-spacing: 1.28px;
+			color: $darkCharcoal
+		}
+		.priceToken {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 500;
+			line-height: 18px; /* 112.5% */
+			letter-spacing: 1.28px;
+			color: $darkGrey
+		}
+	}
+
+	.buttonText {
+		font-size: 14px;
+		font-style: normal;
+		font-weight: 500;
+		line-height: 16px; /* 114.286% */
+		letter-spacing: 1.12px;
+		text-transform: uppercase;
+		color: $white;
+	}
+}
+
+.modalWrapper {
+	position: fixed;
+	inset: 0;
+	z-index: 1111;
+	background: rgba(255, 255, 255, 0.2);
+	backdrop-filter: blur(10px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.modal {
+	background: #FFFFFF;
+	box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+	border-radius: 24px;
+	margin: 24px;
+	position: relative;
+	text-align: center;
+	padding: 66px 32px 32px;
+	width: 540px;
+	max-width: 100%;
+
+	@media (max-width: 1023px) {
+		padding: 40px 23px 26px;
+		width: 100%;
+	}
+
+	.closeButton {
+		position: absolute;
+		top: 16px;
+		right: 16px;
+		background: #000000;
+		border-radius: 50%;
+		width: 28px;
+		height: 28px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+
+		svg > path {
+			fill: #FFFFFF;
+		}
+	}
+
+	.modalHeading {
+		margin-bottom: 16px;
+		font-size: 32px;
+		line-height: 65px;
+		font-family: "Romana BT";
+
+		@media (max-width: 1023px) {
+			font-size: 24px;
+			line-height: 29px;
+		}
+	}
+
+	.modalText {
+		font-size: 21px;
+		line-height: 34px;
+		text-align: center;
+		letter-spacing: -0.02em;
+
+		@media (max-width: 1023px) {
+			font-size: 12px;
+			line-height: 16px;
+		}
+	}
+
+	.modalButton {
+		font-size: 18px;
+		line-height: 20px;
+		padding: 16px;
+		border-radius: 100px;
+		width: 100%;
+		font-weight: bold;
+		border: 1px solid #000000;
+		margin-top: 0;
+
+		&:first-of-type {
+			margin-top: 32px;
+			margin-bottom: 8px;
+			background: #000000;
+			color: #FFFFFF;
+
+			@media (max-width: 1023px) {
+				margin-top: 24px;
+			}
+		}
+	}
+}
+

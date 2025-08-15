@@ -1,0 +1,807 @@
+@import "src/styles/colors";
+@import "src/styles/mixin";
+@import "src/styles/fonts";
+
+.tags {
+	@include font-body3;
+	line-height: 16px;
+	color: $quicksilver;
+	text-transform: uppercase;
+	// min-width: 200px;
+
+	@media(max-width: 1023px) {
+		@include font-body4-mobile;
+	}
+}
+
+.email {
+	@include font-link;
+	line-height: 16px;
+
+	@media(max-width: 1023px) {
+		@include font-link;
+	}
+}
+
+.shareArticle {
+	@include font-h3-mobile;
+	line-height: 18px;
+	font-size: 16px;
+	letter-spacing: 0;
+
+	@media(max-width: 1023px) {
+		@include font-h6;
+	}
+}
+
+.title {
+	@include font-h2;
+	font-size: 30px;
+
+	@media(max-width: 1023px) {
+		@include font-h2-mobile;
+		font-size: 20px;
+	}
+}
+
+.description {
+	@include font-h3-mobile;
+	line-height: 26px;
+
+	letter-spacing: 0.04em;
+	color: $darkGrey;
+
+	@media(max-width: 1023px) {
+		@include font-h6;
+	}
+}
+
+.articleBannerWrap {
+	width: 100%;
+	height: 600px;
+	min-height: 600px;
+
+	@media(max-width: 1080px) {
+		height: 480px;
+		min-height: 480px;
+	}
+
+	@media(max-width: 1023px) {
+		height: 380px;
+		min-height: 380px;
+	}
+
+	@media(max-width:700px) {
+		height: 249px;
+		min-height: 249px;
+	}
+
+	.articleBanner {
+		width: 100%;
+		height: 100%;
+
+		object-fit: cover;
+		object-position: center;
+	}
+}
+
+.caption {
+	@include font-h4;
+	line-height: 20px;
+	color: $quicksilver;
+
+	@media(max-width: 1023px) {
+		@include font-body5;
+		line-height: 14px;
+	}
+}
+
+.contentContainer {
+	// width: 816px;
+	max-width: 816px;
+	margin: 0 auto;
+
+	@media(max-width: 1080px) {
+		max-width: 704px;
+	}
+
+	@media(max-width: 1023px) {
+		width: 100%;
+		max-width: 100%;
+	}
+}
+
+.dateWrap {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+	@include font-h5;
+	line-height: 16px;
+	color: $quicksilver;
+
+	@media(max-width: 1023px) {
+		@include font-body4-mobile;
+	}
+}
+
+.content {
+	// display: flex;
+	// flex-direction: column;
+	// align-items: flex-start;
+	width: 100%;
+
+	h4 {
+
+		// margin-left: 54px;
+		color: #A0A0A0;
+		font-size: 16px;
+		line-height: 20px;
+		letter-spacing: 0.04em;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+	}
+
+	h1,
+	h2,
+	h3,
+	h5,
+	h6 {
+		@include font-h3;
+		font-size: 30px;
+		color: $darkCharcoal;
+		width: 100%;
+		padding-left: 56px;
+		padding-right: 56px;
+		margin-top: 64px;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+		@media(max-width: 1023px) {
+			@include font-h3-mobile;
+			max-width: 100%;
+			padding-left: 0px;
+			padding-right: 0px;
+			margin-top: 24px;
+		}
+
+		span {
+			@include font-h4;
+			line-height: 20px;
+			color: $quicksilver !important;
+			padding-left: 56px;
+			padding-right: 56px;
+			margin-top: 8px;
+
+			@media(max-width: 1023px) {
+				@include font-body5;
+				line-height: 14px;
+				padding-left: 0px;
+				padding-right: 0px;
+			}
+		}
+
+		&:has(iframe, img, video) {
+			padding-left: 0px;
+			padding-right: 0px;
+		}
+	}
+
+	pre {
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+	}
+
+	blockquote {
+		@media(max-width: 1023px) {
+			width: 100%;
+			max-width: 100%;
+		}
+
+		p {
+			@include font-h3;
+			font-size: 22px;
+			font-style: italic;
+
+			@media(max-width: 1023px) {
+				@include font-link;
+			}
+		}
+
+		cite {
+			margin-top: 16px;
+			width: 100%;
+			display: block;
+			@include font-h3-mobile;
+			font-size: 24px;
+			color: $darkGrey;
+			text-align: right;
+
+			@media(max-width: 1023px) {
+				@include font-h4;
+				line-height: 22px;
+			}
+		}
+	}
+
+	p {
+		@include font-h3-mobile;
+		font-size: 24px;
+		color: $darkCharcoal;
+		width: 100%;
+		padding-left: 56px;
+		padding-right: 56px;
+		margin-top: 64px;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+		@media(max-width: 1023px) {
+			@include font-h4;
+			line-height: 22px;
+			max-width: 100%;
+			padding-left: 0px;
+			padding-right: 0px;
+			margin-top: 24px;
+		}
+
+		
+
+		// span {
+		// 	@include font-h2-mobile;
+		// 	font-size: 24px;
+		// }
+
+
+		
+		strong {
+			@include font-h2-mobile;
+			font-size: 24px;
+		}
+
+		blockquote {
+			@media(max-width: 1023px) {
+				width: 100%;
+				max-width: 100%;
+			}
+
+			p {
+				@include font-h3;
+				font-size: 22px;
+				font-style: italic;
+
+				@media(max-width: 1023px) {
+					@include font-link;
+				}
+			}
+
+			cite {
+				margin-top: 16px;
+				width: 100%;
+				display: block;
+				@include font-h3-mobile;
+				font-size: 24px;
+				color: $darkGrey;
+				text-align: right;
+
+				@media(max-width: 1023px) {
+					@include font-h4;
+					line-height: 22px;
+				}
+			}
+		}
+
+		&:has(iframe, img, video) {
+			padding-left: 0px;
+			padding-right: 0px;
+		}
+
+	}
+
+	a {
+		text-decoration: underline;
+	}
+
+	h2 {
+		border-left: 2px solid #D8D8D8;
+		color: $darkCharcoal;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+	}
+
+	blockquote {
+		@media(max-width: 1023px) {
+			width: 100%;
+			max-width: 100%;
+		}
+
+		p {
+			@include font-h3;
+			font-size: 22px;
+			font-style: italic;
+
+			@media(max-width: 1023px) {
+				@include font-link;
+			}
+		}
+
+		cite {
+			margin-top: 16px;
+			width: 100%;
+			display: block;
+			@include font-h3-mobile;
+			font-size: 24px;
+			color: $darkGrey;
+			text-align: right;
+
+			@media(max-width: 1023px) {
+				@include font-h4;
+				line-height: 22px;
+			}
+		}
+
+		h4 {
+			margin-top: 16px;
+			width: 100%;
+			display: block;
+			@include font-h3-mobile;
+			font-size: 24px;
+			color: $darkGrey;
+			text-align: right;
+			padding-right: 56px;
+			padding-left: 56px;
+
+			@media(max-width: 1023px) {
+				@include font-h4;
+				line-height: 22px;
+				padding-right: 0px;
+				padding-left: 0px;
+			}
+		}
+	}
+
+	iframe,
+	img,
+	video {
+		width: 100%;
+		height: 100%;
+
+		object-fit: cover;
+		object-position: center;
+	}
+
+	// span.custom-span {
+	// 	font-size: 16px;
+	// 	font-style: normal;
+	// 	font-weight: 400;
+	// 	line-height: 20px; /* 125% */
+	// 	letter-spacing: 0.64px;
+	// 	color: #A0A0A0;
+	// 	margin-top: 8px;
+	// 	padding-left: 56px;
+	// 	padding-right: 56px;
+	// }
+}
+
+// Raed more styles tiny
+.contentReadMore {
+	&:last-child {
+		margin-bottom: 0px;
+	}
+
+	h4 {
+
+		margin-left: 54px;
+		color: #A0A0A0;
+		font-size: 16px;
+		line-height: 20px;
+		letter-spacing: 0.04em;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+	}
+
+	h1,
+	h2,
+	h3,
+	h5,
+	h6 {
+		@include font-h3;
+		font-size: 30px;
+		color: $darkCharcoal;
+		width: 100%;
+		padding-left: 56px;
+		padding-right: 56px;
+		margin-top: 64px;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+		@media(max-width: 1023px) {
+			@include font-h3-mobile;
+			max-width: 100%;
+			padding-left: 0px;
+			padding-right: 0px;
+		}
+
+		span {
+			@include font-h4;
+			line-height: 20px;
+			color: $quicksilver !important;
+			padding-left: 56px;
+			padding-right: 56px;
+			margin-top: 8px;
+
+			@media(max-width: 1023px) {
+				@include font-body5;
+				line-height: 14px;
+				padding-left: 0px;
+				padding-right: 0px;
+			}
+		}
+
+		&:has(iframe, img, video) {
+			padding-left: 0px;
+			padding-right: 0px;
+		}
+	}
+
+	pre {
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+	}
+
+	blockquote {
+		@media(max-width: 1023px) {
+			width: 100%;
+			max-width: 100%;
+		}
+
+		p {
+			@include font-h3;
+			font-size: 22px;
+			font-style: italic;
+
+			@media(max-width: 1023px) {
+				@include font-link;
+			}
+		}
+
+		cite {
+			margin-top: 16px;
+			width: 100%;
+			display: block;
+			@include font-h3-mobile;
+			font-size: 24px;
+			color: $darkGrey;
+			text-align: right;
+
+			@media(max-width: 1023px) {
+				@include font-h4;
+				line-height: 22px;
+			}
+		}
+	}
+
+	p {
+		@include font-link;
+		margin-bottom: 8px;
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+		@media(max-width: 1023px) {
+			@include font-body;
+			line-height: 22px;
+		}
+
+		a {
+			@include font-link;
+			word-break: break-all;
+			word-wrap: break-word;
+			display: inline-block;
+			max-width: 100%;
+			overflow-wrap: break-word;
+			text-decoration: underline;
+
+			@media(max-width: 1023px) {
+				@include font-body;
+				line-height: 22px;
+			}
+		}
+
+		strong {
+			@include font-h2-mobile;
+			font-size: 24px;
+		}
+
+		blockquote {
+			@media(max-width: 1023px) {
+				width: 100%;
+				max-width: 100%;
+			}
+
+			p {
+				@include font-h3;
+				font-size: 22px;
+				font-style: italic;
+
+				@media(max-width: 1023px) {
+					@include font-link;
+				}
+			}
+
+			cite {
+				margin-top: 16px;
+				width: 100%;
+				display: block;
+				@include font-h3-mobile;
+				font-size: 24px;
+				color: $darkGrey;
+				text-align: right;
+
+				@media(max-width: 1023px) {
+					@include font-h4;
+					line-height: 22px;
+				}
+			}
+		}
+
+		&:has(iframe, img, video) {
+			padding-left: 0px;
+			padding-right: 0px;
+		}
+
+	}
+
+	a {
+		@include font-link;
+		// word-break: break-all;
+		word-wrap: break-word;
+		display: inline-block;
+		max-width: 100%;
+		// overflow-wrap: break-word;
+		text-decoration: underline;
+
+		word-break: break-word;
+		overflow-wrap: break-word;
+		white-space: normal;
+
+		@media(max-width: 1023px) {
+			@include font-body;
+			line-height: 22px;
+		}
+	}
+
+	h2 {
+		border-left: 2px solid #D8D8D8;
+		color: $darkCharcoal;
+	}
+
+	blockquote {
+		@media(max-width: 1023px) {
+			width: 100%;
+			max-width: 100%;
+		}
+
+		p {
+			@include font-h3;
+			font-size: 22px;
+			font-style: italic;
+
+			@media(max-width: 1023px) {
+				@include font-link;
+			}
+		}
+
+		cite {
+			margin-top: 16px;
+			width: 100%;
+			display: block;
+			@include font-h3-mobile;
+			font-size: 24px;
+			color: $darkGrey;
+			text-align: right;
+
+			@media(max-width: 1023px) {
+				@include font-h4;
+				line-height: 22px;
+			}
+		}
+
+		h4 {
+			margin-top: 16px;
+			width: 100%;
+			display: block;
+			@include font-h3-mobile;
+			font-size: 24px;
+			color: $darkGrey;
+			text-align: right;
+			// padding-right: 56px;
+
+			@media(max-width: 1023px) {
+				@include font-h4;
+				line-height: 22px;
+				// padding-right: 56px;
+			}
+		}
+	}
+
+	iframe,
+	img,
+	video {
+		width: 100%;
+		height: 100%;
+
+		object-fit: cover;
+		object-position: center;
+	}
+
+	// span.custom-span {
+	// 	font-size: 16px;
+	// 	font-style: normal;
+	// 	font-weight: 400;
+	// 	line-height: 20px; /* 125% */
+	// 	letter-spacing: 0.64px;
+	// 	color: #A0A0A0;
+	// 	margin-top: 8px;
+	// 	padding-left: 56px;
+	// 	padding-right: 56px;
+	// }
+} 
+
+// ==// Raed more styles tiny ==//
+
+.contentTitle {
+	@include font-h3;
+	font-size: 30px;
+	color: $darkCharcoal;
+
+	@media(max-width: 1023px) {
+		@include font-h3-mobile;
+	}
+}
+
+.contentTitleMod {
+	width: 100%;
+	display: block;
+	border-left: 1px solid $gainsboro;
+	padding-left: 64px;
+	padding-right: 56px;
+
+	@media(max-width: 1023px) {
+		@include font-h3-mobile;
+	}
+}
+
+.contentDesc {
+	@include font-h3-mobile;
+	font-size: 24px;
+	color: $darkCharcoal;
+
+	@media(max-width: 1023px) {
+		@include font-h4;
+		line-height: 22px;
+	}
+
+	span {
+		@include font-h2-mobile;
+		font-size: 24px;
+	}
+}
+
+.contentImage {
+	width: 100%;
+	height: 100%;
+
+	object-fit: cover;
+	object-position: center;
+}
+
+.contentBlockquote {
+	width: 704px;
+	max-width: 704px;
+
+	@media(max-width: 1023px) {
+		width: 100%;
+		max-width: 100%;
+	}
+
+	p {
+		@include font-h3;
+		font-size: 22px;
+		font-style: italic;
+
+		@media(max-width: 1023px) {
+			@include font-link;
+		}
+	}
+
+	cite {
+		margin-top: 16px;
+		width: 100%;
+		display: block;
+		@include font-h3-mobile;
+		font-size: 24px;
+		color: $darkGrey;
+		text-align: right;
+
+		@media(max-width: 1023px) {
+			@include font-h4;
+			line-height: 22px;
+		}
+	}
+}
+
+.contentReadMoreTitle {
+	@include font-body;
+	line-height: 18px;
+	letter-spacing: 1.28px;
+	text-transform: uppercase;
+	color: $darkCharcoal;
+	margin-bottom: 32px;
+
+	@media(max-width: 1023px) {
+		@include font-caption-mobile;
+	}
+}
+
+.contentReadMoreInfo {
+	@include font-link;
+
+	@media(max-width: 1023px) {
+		@include font-body;
+		line-height: 22px;
+	}
+
+}
+
+.contentReadMoreInfoLink {
+	@include font-link;
+	word-break: break-all;
+	/* или попробуйте */
+	word-wrap: break-word;
+	/* Дополнительно можно добавить */
+	display: inline-block;
+	max-width: 100%;
+	/* Это ограничит ширину ссылки */
+	overflow-wrap: break-word;
+
+	@media(max-width: 1023px) {
+		@include font-body;
+		line-height: 22px;
+	}
+}
+
+// =======================================
+
+
+.shareArticleWrap {
+	cursor: pointer;
+}
+
+.tooltip {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+
+	li {
+		display: flex;
+		align-items: center;
+		font-size: 16px;
+		padding: 4px 0;
+
+		a {
+			display: flex;
+			align-items: center;
+			gap: 6px;
+		}
+	}
+}

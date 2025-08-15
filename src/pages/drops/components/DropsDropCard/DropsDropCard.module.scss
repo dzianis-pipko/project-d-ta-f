@@ -1,0 +1,59 @@
+@import "src/styles/colors";
+@import "src/styles/mixin";
+
+.title {
+	font-size: 32px;
+	line-height: 35px;
+}
+
+.dropVideo {
+	width: 100%;
+
+	@include on-hover-cursor;
+
+	& > div {
+		transition: transform 0.5s ease-in-out;
+	}
+
+	&:hover {
+		& > div {
+			transform: scale(1.1);
+		}
+	}
+
+	img {
+		object-fit: cover;
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	video {
+		position: absolute;
+		inset: 0;
+		height: 100%;
+		width: 100%;
+		object-fit: cover;
+	}
+}
+
+.creatorContainer {
+	@include no-scroll-bar;
+}
+
+.artistsContainer {
+	position: relative;
+	@media (max-width: 1023px) {
+		display: flex;
+		gap: 12px;
+	}
+
+	& > div {
+		position: absolute;
+
+		@media (max-width: 1023px) {
+			position: relative;
+		}
+	}
+}

@@ -1,0 +1,243 @@
+@import "src/styles/fonts";
+@import "src/styles/colors";
+@import "src/styles/mixin";
+
+.container {
+  position: relative;
+  margin-top: 128px;
+  width: 100%;
+  height: 600px;
+
+  @media (max-width: 1023px) {
+    margin-top: 48px;
+  }
+
+  :global(.alice-carousel__stage-item) {
+    width: 100% !important;
+  }
+
+  .videoContainer {
+    width: 100%;
+    height: 600px;
+    background-color: #00000099;
+    overflow: hidden;
+
+    video,
+    img {
+      height: 600px;
+      object-fit: cover;
+      width: 100%;
+    }
+  }
+
+  .prevButton,
+  .nextButton {
+    z-index: 2;
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    top: 280px;
+    background-color: $white;
+    border-radius: 50%;
+    box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.03),
+      0px 12px 16px -4px rgba(0, 0, 0, 0.08);
+
+    @media screen and (max-width: 996px) {
+      background-color: unset;
+    }
+  }
+
+  .prevButton {
+    left: -20px;
+    transform: rotate(-180deg);
+    
+    @media (max-width: 1376px) {
+      left: -8px;
+    }
+  }
+
+  .nextButton {
+    right: -20px;
+
+    @media (max-width: 1376px) {
+      right: -8px;
+    }
+  }
+
+  .content {
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+    color: $white;
+    position: absolute;
+    right: 0;
+    top: -32px;
+    bottom:0;
+    left: 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 24px;
+
+    .title {
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      @include font-h6;
+      font-size: 16px;
+      letter-spacing: 0.08rem;
+      line-height: 18px;
+
+      @media (max-width: 1023px) {
+        @include font-h6-mobile;
+        margin-bottom: 16px;
+      }
+    }
+
+    .name {
+      margin-bottom: 24px;
+      @include font-h2;
+      font-size: 30px;
+
+      @media (max-width: 1023px) {
+        @include font-h2-mobile;
+      }
+    }
+
+    .text {
+      margin-bottom: 22px;
+      @include font-body;
+      max-width: 573px;
+      min-height: 58px;
+      font-size: 18px;
+      line-height: 22px;
+
+      @media (max-width: 1023px) {
+        @include font-body-mobile;
+      }
+    }
+
+    .joinButtonText {
+      @media (max-width: 1023px) {
+        @include font-body3;
+      }
+    }
+  }
+
+  .whiteLine {
+    height: 2px;
+    width: 100%;
+    position: absolute;
+    bottom: 89px;
+    z-index: 1;
+    background-color: $white;
+  }
+
+  .cities {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    display: flex;
+    gap: 100px;
+    width: 100%;
+    overflow-x: scroll;
+    padding: 8px 30px 0;
+
+    @include no-scroll-bar;
+
+    .empty {
+      position: relative;
+
+      .dot {
+        height: 16px;
+        width: 16px;
+        border-radius: 50%;
+        background-color: $darkCharcoal;
+        border: 1px solid $white;
+        margin-bottom: 20px;
+      }
+    }
+
+    .city {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      .dot {
+        height: 16px;
+        width: 16px;
+        border-radius: 50%;
+        background-color: $white;
+        margin-bottom: 20px;
+      }
+
+      .active {
+        position: relative;
+        //
+        //.line {
+        //	height: 4px;
+        //	width: 200vw;
+        //	position: relative;
+        //	top: 0px;
+        //	margin-left: -200vw;
+        //	bottom: 1px;
+        //	z-index: 1;
+        //	background-color: $white;
+        //}
+
+        margin-top: -8px;
+        height: 32px;
+        width: 32px;
+        border-radius: 50%;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .dot {
+          margin-bottom: 0;
+          height: 16px;
+          width: 16px;
+          border-radius: 50%;
+          background-color: $white;
+          z-index: 3;
+        }
+
+        .dotBig {
+          z-index: 2;
+          border-radius: 50%;
+          position: absolute;
+          inset: 0;
+          background-color: $gainsboro;
+          height: 32px;
+          width: 32px;
+        }
+      }
+
+      .name {
+        cursor: pointer;
+        background-color: $darkCharcoal;
+        color: $gainsboro;
+        padding: 7px 24px;
+        border-radius: 100px;
+        @include font-body3;
+        white-space: nowrap;
+        text-transform: uppercase;
+        font-size: 16px;
+
+        &.selected {
+          color: $darkCharcoal;
+          background-color: $gainsboro;
+        }
+        @media (hover: hover) and (pointer: fine) {
+          &:hover {
+            color: $white;
+            background-color: $black;
+          }
+        }
+      }
+    }
+  }
+}

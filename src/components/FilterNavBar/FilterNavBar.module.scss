@@ -1,0 +1,20 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.filterWrapper {
+    border-bottom: 1px solid $gainsboro;
+}
+
+.filterWrapperActivity {
+    border-bottom: 0px solid $gainsboro;
+}
+
+.filterShare {
+    display: flex;
+    height: 24px;
+    gap: 16px;
+    align-items: center;
+    cursor: pointer;
+    padding-left: 10px;
+}

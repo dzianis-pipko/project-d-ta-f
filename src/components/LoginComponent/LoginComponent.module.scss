@@ -1,0 +1,547 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.modalWrapper {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 539px;
+  padding: 32px 32px 56px 32px;
+
+  background: $white;
+  box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.75);
+
+  &_mobile {
+    width: 100%;
+    height: 100%;
+    padding: 16px 24px 56px;
+    box-shadow: none;
+  }
+}
+
+.modalHeader_mobile {
+  padding: 11.5px 0;
+}
+
+.closeButton {
+  margin-left: auto;
+}
+
+.modalTitle {
+  width: 100%;
+
+  font-family: Soehne, sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 34px;
+  text-align: center;
+
+  &_result {
+    width: 100%;
+    padding-bottom: 24px;
+    border-bottom: 1px solid $gray95;
+  }
+
+  @media (max-width: 1030px) {
+    @include font-h2-mobile;
+
+    padding-bottom: 24px;
+    font-size: 20px;
+    border-bottom: 1px solid $gray95;
+  }
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  width: 100%;
+  padding-top: 24px;
+
+  border-top: 1px solid $gray95;
+
+  &_verification {
+    gap: 8px;
+    padding-top: 0;
+    border: none;
+  }
+
+  @media (max-width: 1030px) {
+    gap: 8px;
+    padding-top: 0;
+    border: none;
+
+    .text {
+      font-size: 18px;
+      line-height: 22px;
+
+      &_bold {
+        font-size: 24px;
+        line-height: 22px;
+      }
+    }
+  }
+}
+
+.inputBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  width: 100%;
+  padding-top: 24px;
+
+  border-top: 1px solid $gray95;
+
+  &_verification {
+    padding-top: 0;
+    border: none;
+  }
+
+  @media (max-width: 1030px) {
+    padding: 0;
+    border: none;
+
+    &_login {
+      margin-top: 104px;
+    }
+  }
+}
+
+.inputText {
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+
+  @media (max-width: 1030px) {
+    font-family: Soehne, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 14px;
+  }
+}
+
+.input {
+  width: 100%;
+  height: 40px;
+  padding: 10px 12px;
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+
+  background: $white;
+  border: 1px solid $gainsboro;
+  border-radius: 6px;
+
+  &::placeholder {
+    color: $gainsboro;
+  }
+
+  &_verification {
+    width: 40px;
+    height: 48px;
+    padding: 0;
+
+    font-size: 18px;
+    text-align: center;
+    text-transform: uppercase;
+
+    border-radius: 2px;
+  }
+
+  &_error {
+    border-color: red;
+  }
+
+  @media (max-width: 1030px) {
+    padding: 10px 12px;
+
+    font-family: Soehne, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 14px;
+
+    &_verification {
+      width: 26.667px;
+      height: 32px;
+      padding: 0;
+      font-size: 18px;
+    }
+
+    &:focus {
+      font-size: 16px;
+    }
+  }
+}
+
+.blockBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  @media (max-width: 1030px) {
+    flex-grow: 1;
+    justify-content: flex-start;
+
+    .text {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 18px;
+    }
+  }
+}
+
+.btn {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 24px;
+
+  font-family: Soehne, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 16px;
+  color: $white;
+  text-transform: uppercase;
+  letter-spacing: 1.12px;
+
+  background: $darkCharcoal;
+  border-radius: 100px;
+
+  &:disabled {
+    background: $gainsboro;
+  }
+
+  &_again {
+    margin-top: auto;
+  }
+
+  @media (max-width: 1030px) {
+    //padding: 6px 16px;
+    //font-size: 11px;
+    //line-height: 18px;
+    svg {
+      transform-origin: center;
+    }
+
+    &_email {
+      svg {
+        transform: scale(0.857);
+      }
+    }
+
+    &_wallet {
+      svg {
+        transform: scale(0.75);
+      }
+    }
+
+    &_result {
+      padding: 12px 24px;
+      font-size: 14px;
+      line-height: 16px;
+    }
+  }
+}
+
+.caption {
+  width: 100%;
+  padding-top: 24px;
+
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+  text-align: center;
+
+  border-top: 1px solid $gray95;
+
+  & span {
+    cursor: pointer;
+    display: inline-block;
+    border-bottom: 1px solid $darkCharcoal;
+  }
+
+  @media (max-width: 1030px) {
+    margin-top: auto;
+    font-size: 12px;
+    line-height: 14px;
+  }
+}
+
+.text {
+  margin: 0 auto;
+
+  font-family: Soehne, sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+  color: $darkCharcoal;
+  text-align: center;
+
+  &_bold {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+  }
+
+  &_again {
+    padding-bottom: 40px;
+    @media (max-width: 1030px) {
+      margin-top: 104px;
+      font-size: 14px;
+      line-height: 18px;
+    }
+  }
+
+  &_2 {
+    font-size: 14px;
+    line-height: 18px;
+    color: $black;
+
+    @media (max-width: 1030px) {
+      padding: 8px 0;
+    }
+  }
+
+
+}
+
+.errorCode {
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  line-height: 18px;
+  color: $darkCharcoal;
+  text-align: center;
+
+  &:first-letter {
+    text-transform: uppercase;
+  }
+}
+
+.iconEmailBig {
+  @media (max-width: 1030px) {
+    margin-bottom: 106px;
+  }
+}
+
+.wrapperVerification {
+  width: 100%;
+
+  @media (max-width: 1030px) {
+    flex-grow: 1;
+  }
+}
+
+.wrapperResult {
+  width: 100%;
+  height: 100%;
+}
+
+.resentText {
+  cursor: pointer;
+
+  margin: 0 auto;
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+  color: $quicksilver;
+  text-align: center;
+  text-decoration-line: underline;
+
+  @media (max-width: 1030px) {
+    font-size: 16px;
+    line-height: 18px;
+  }
+}
+
+.resultEmail {
+  @media (max-width: 1030px) {
+    margin-top: 102px;
+  }
+}
+
+.loaderWrapper {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto;
+
+  @media (max-width: 1030px) {
+    width: 32px;
+    height: 32px;
+
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+
+.loader {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+
+  transition: opacity 1s ease-out 300ms;
+  animation: spin 1s linear infinite;
+
+  & svg {
+    image-rendering: optimizeQuality;
+    shape-rendering: geometricPrecision
+  }
+
+  &_opacity {
+    animation: fadeIn 0.8s forwards;
+  }
+}
+
+.authSuccess {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0;
+
+  transition: opacity 1s;
+
+  & svg {
+    image-rendering: optimizeQuality;
+    shape-rendering: geometricPrecision
+  }
+
+  &_visibly {
+    animation: fadeIn 0.5s forwards;
+  }
+}
+
+.checkboxBlock {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  padding-top: 24px;
+
+  &_signUp {
+    padding-top: 48px;
+  }
+
+  &_error * {
+    color: $red !important;
+    border-color: $red !important;
+    fill: $red !important;
+  }
+
+  @media (max-width: 1030px) {
+    gap: 8px;
+    width: 100%;
+    margin-top: auto;
+  }
+}
+
+.checkbox {
+  @media (max-width: 1030px) {
+    transform-origin: center center;
+    transform: scale(0.75);
+  }
+}
+
+.checkboxText {
+  font-family: Soehne, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+  text-align: start;
+
+  @media (max-width: 1030px) {
+    font-size: 10px;
+    line-height: 14px;
+  }
+}
+
+.link {
+  border-bottom: 1px solid $darkCharcoal;
+
+
+  &:visited {
+    color: $darkCharcoal;
+  }
+}
+
+.errorEmail {
+  margin-top: 12px;
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  line-height: 18px;
+  color: $red;
+  text-align: center;
+}

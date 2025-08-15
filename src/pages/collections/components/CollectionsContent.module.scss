@@ -1,0 +1,38 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.showMoreBtn {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  line-height: 26px;
+
+  @include font-h3-mobile;
+
+  @media(max-width: 1080px) {
+    @include font-h6;
+  }
+}
+
+.eventCuratorsSelectionTokenCardModItem {
+  & .cotainer {
+    padding: 0;
+  }
+}
+
+.noResults {
+  //styleName: Text/Desktop/Body 2;
+
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+  color: $darkCharcoal;
+
+
+  @media (max-width: 1023px) {
+    @include font-h2-mobile;
+
+    font-size: 22px;
+  }
+}

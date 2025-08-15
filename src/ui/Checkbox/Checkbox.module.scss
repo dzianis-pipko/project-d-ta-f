@@ -1,0 +1,125 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.checkboxContainer {
+    cursor: pointer;
+    user-select: none;
+
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+}
+
+.checkbox {
+    cursor: pointer;
+
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    opacity: 0;
+}
+
+.checkmark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 16px;
+    height: 16px;
+
+    background-color: white;
+    border: 1px solid;
+    border-color: #D8D8D8;
+    border-radius: 2px;
+
+    transition: all 0.3s;
+}
+
+.checkboxContainer:hover .checkbox:not(:checked)~.label {
+    opacity: 0.9;
+}
+
+.checkboxContainer:hover .checkbox:checked~.label {
+    opacity: 1;
+}
+
+.checkbox:checked~.checkmark {
+    border-color: black;
+}
+
+.checkboxIconContainer {
+    position: relative;
+}
+
+.checkboxIcon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: none;
+}
+
+.checkbox:checked~.checkboxIcon {
+    display: flex;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox:checked~.checkmark:after {
+    display: block;
+}
+
+/* .checkboxContainer .checkmark:after {
+    left: 6px;
+    top: 2px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+ */
+.label {
+    margin-left: 16px;
+
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 26px;
+    color: $black;
+    /* 130% */
+    letter-spacing: 0.8px;
+}
+
+.checkboxContainerTrait {
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+
+    .label {
+        font-size: 18px;
+        font-weight: 400;
+        font-style: normal;
+        line-height: 22px;
+        /* 122.222% */
+        color: #666;
+    }
+
+    .count {
+        font-size: 16px;
+        font-weight: 400;
+        font-style: normal;
+        line-height: 18px;
+        /* 112.5% */
+        color: #A0A0A0;
+    }
+}

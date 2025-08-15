@@ -1,0 +1,26 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+
+.container {
+	// padding-bottom: 128px;
+	width: 100%;
+
+	@media (max-width: 1023px) {
+		// padding-top: 64px;
+		padding-bottom: 32px;
+	}
+    // @media (max-width: 1200px) {
+    // }
+
+    // @media (max-width: 720px) {
+    // }
+
+	.title {
+		h6 {
+			@include font-h6;
+			text-transform: uppercase;
+			color: $darkCharcoal;
+		}
+	}
+	
+}

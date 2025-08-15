@@ -1,0 +1,44 @@
+@import "src/styles/colors";
+@import "src/styles/mixin";
+
+.container {
+	display: flex;
+	width: 100%;
+	gap: 8px;
+	overflow-y: auto;
+	@include no-scroll-bar;
+
+	@media (max-width: 1416px) {
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+
+	button {
+		white-space: nowrap;
+		font-size: 18px;
+		line-height: 20px;
+		font-weight: 400;
+		color: $black;
+		background: $white;
+		padding: 4px 12px;
+		border: 1px solid $gainsboro;
+		border-radius: 100px;
+		transition: 0.3s;
+
+		&.active {
+			background: $black;
+			color: $white;
+
+		}
+
+		&:hover {
+			color: $gainsboro;
+		}
+
+		@media (max-width: 1023px) {
+			font-size: 16px;
+			line-height: 18px;
+		}
+
+	}
+}

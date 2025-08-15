@@ -1,0 +1,28 @@
+.button {
+	background: #e3000f;
+	border-radius: 100px;
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 9px 16px;
+	width: fit-content;
+
+	&.inProgress {
+		background: #000000;
+	}
+
+	&.verify {
+		cursor: pointer;
+	}
+
+	.buttonText {
+		font-weight: 500;
+		font-size: 16px;
+		line-height: 21px;
+		display: flex;
+		align-items: center;
+		letter-spacing: 0.1px;
+		margin-left: 6px;
+	}
+}

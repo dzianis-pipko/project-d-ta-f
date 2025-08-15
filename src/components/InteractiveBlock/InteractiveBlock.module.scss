@@ -1,0 +1,124 @@
+@import "src/styles/colors";
+@import "src/styles/mixin";
+@import "src/styles/fonts";
+
+.interactiveContainer {
+    width: 100%;
+    margin-top: 80px;
+
+    @media (max-width: 1023px) {
+        margin-top: 32px;
+    }
+
+    .frame {
+        position: relative;
+        width: 100%;
+        padding: 56px;
+        background: $gray95;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 16px;
+
+        @media (max-width: 1023px) {
+            // padding: 0;
+            // height: 600px;
+        }
+
+        .badgeContainer {
+            position: absolute;
+            left: 16px;
+            top: 16px;
+        }
+
+        .buttonContainer {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .smallBtn {
+                padding: 4px 7px;
+                border-radius: 100px;
+                background-color: $white;
+                cursor: pointer;
+            }
+        }
+
+        .interactiveImage {
+            width: 100%;
+            @media (max-width: 1023px) {
+                height: 230px;
+            }
+
+            img {
+                // object-fit: cover;
+                object-fit: contain;
+                width: 100%;
+                aspect-ratio: inherit;
+                min-height: 100%;
+                max-height: 100%;
+            }
+        }
+    }
+
+    .info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @media (max-width: 1023px) {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .infoLeft {
+            display: flex;
+            flex-direction: column;
+
+            .artist {
+                @include font-h4;
+                color: $black;
+            }
+
+            .tokenName {
+                @include font-body2;
+                color: $darkGrey;
+                margin-bottom: 16px;
+                @media (max-width: 1023px) {
+                    margin-bottom: 6px;
+                }
+            }
+        }
+
+        .infoRight {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+
+            @media (max-width: 1023px) {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .tokenPrice {
+                color: $darkGrey;
+                @include font-body3;
+
+                span {
+                    color: $darkCharcoal;
+                }
+            }
+        }
+    }
+}
+
+.buttonText {
+    display: flex;
+    gap: 8px;
+
+    @media (max-width: 1023px) {
+        @include font-body3;
+    }
+}

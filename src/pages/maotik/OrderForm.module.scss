@@ -1,0 +1,28 @@
+.form {
+
+	input {
+		width: 100%;
+		border: 1px solid #fff;
+		padding: 0 10px;
+		height: 72px;
+		background: transparent;
+		color: #FFFFFF;
+
+		&:focus {
+			outline: none;
+		}
+	}
+
+	.modalButton {
+		padding: 16px;
+		width: 100%;
+		background: #FFFFFF;
+		color: #000000;
+		font-size: 21px;
+		font-style: normal;
+		font-weight: 600;
+		line-height: 20px; /* 95.238% */
+		height: 72px;
+	}
+
+}

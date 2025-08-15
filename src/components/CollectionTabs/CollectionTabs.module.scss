@@ -1,0 +1,402 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+@import 'src/styles/mixin';
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /*   gap: 64px; */
+  border-top: 1px solid $gainsboro;
+
+  @media screen and (max-width: 1023px) {
+    /*     gap: 32px; */
+  }
+}
+
+.head {
+  display: flex;
+  gap: 32px;
+  padding-bottom: 64px;
+
+  @media screen and (max-width: 1023px) {
+    // padding-bottom: 40px;
+    padding-bottom: 32px;
+  }
+
+  li {
+    position: relative;
+    display: flex;
+    padding: 16px 0 0;
+    color: $darkCharcoal;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 0.08em;
+
+    @media screen and (max-width: 1023px) {
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0.04em;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background-color: transparent;
+      top: -2px;
+      right: 0;
+      left: 0;
+    }
+  }
+}
+
+.active {
+  &::after {
+    background-color: $red !important;
+  }
+}
+
+.overview {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 64px;
+
+  @media screen and (max-width: 1023px) {
+    flex-direction: column;
+    gap: 32px;
+  }
+}
+
+.overviewList {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  max-width: 896px;
+  // min-width: 0; /* Разрешаем блоку уменьшаться */
+  // max-width: 896px; /* Ограничиваем максимальную ширину */
+  // flex-shrink: 0;
+
+  // flex: 0 0 896px; /* flex-grow: 0; flex-shrink: 0; flex-basis: 896px */
+  // max-width: 896px; /* Чтобы убедиться, что не выйдем за рамки */
+
+  @media screen and (max-width: 1023px) {
+    max-width: unset;
+    gap: 32px;
+  }
+}
+
+.overviewItem {
+  display: flex;
+  flex-direction: column;
+
+  h6 {
+    color: $darkCharcoal;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 0.08em;
+    padding-bottom: 16px;
+
+    @media screen and (max-width: 1023px) {
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      line-height: 18px;
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    li {
+      font-size: 24px;
+      line-height: 28px;
+      color: $darkCharcoal;
+
+      @media screen and (max-width: 1023px) {
+        font-size: 16px;
+        line-height: 22px;
+      }
+    }
+  }
+}
+
+.overviewInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 416px;
+
+  @media (max-width: 1023px){
+     width: 100%;
+     min-width: 0px;
+  }
+}
+
+.overviewRoyalties {
+  display: flex;
+  gap: 70px;
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid $greyDarkLight;
+
+  @media screen and (max-width: 1023px) {
+    flex-direction: column;
+    gap: 32px;
+  }
+}
+
+.royaltiesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.royaltiesItem {
+  span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: $darkCharcoal;
+    padding-bottom: 10px;
+    font-size: 18px;
+    line-height: 22px;
+
+    @media screen and (max-width: 1023px) {
+      font-size: 18px;
+      line-height: 22px;
+    }
+
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+
+      p {
+        font-size: 16px;
+        line-height: 18px;
+        color: $darkGrey;
+
+        @media screen and (max-width: 1023px) {
+          font-size: 12px;
+          line-height: 14px;
+        }
+      }
+    }
+  }
+}
+
+.overviewRoyaltiesTitle {
+  color: $quicksilver;
+  padding-bottom: 10px;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.04em;
+
+  @media screen and (max-width: 1023px) {
+    font-size: 11px;
+    line-height: 14px;
+  }
+}
+
+.overviewEtherscan {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  color: #000;
+
+  @media screen and (max-width: 1023px) {
+    justify-content: space-between;
+  }
+
+  span {
+    color: $quicksilver;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.04em;
+
+    @media screen and (max-width: 1023px) {
+      font-size: 11px;
+      line-height: 14px;
+    }
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    font-size: 18px;
+    line-height: 22px;
+
+    @media screen and (max-width: 1023px) {
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 18px; /* 128.571% */
+    }
+  }
+}
+
+.inputSearch {
+  width: 100%;
+  // height: 34px;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 112.5% */
+  color: $black;
+  // margin-left: 10px;
+  box-sizing: border-box;
+  border: none;
+
+  &::placeholder {
+      color: $quicksilver;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 18px; /* 112.5% */
+  }
+}
+
+.overviewContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.activityItem {
+  display: flex;
+  gap: 32px;
+  background-color: #F2F2F2;
+  padding: 8px 16px;
+
+  &:nth-child(even) {
+    background-color: unset;
+  }
+
+  @media screen and (max-width: 1023px) {
+    padding: 13px 8px;
+  }
+}
+
+.activityStatus {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  line-height: 22px;
+  color: $darkCharcoal;
+  min-width: 136px;
+
+  @media screen and (max-width: 1023px) {
+    display: none;
+  }
+}
+
+.activityInfo {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+
+
+  @media screen and (max-width: 1023px) {
+    gap: 8px;
+  }
+}
+
+.activityInfoImg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+
+  @media screen and (max-width: 1023px) {
+    width: 56px;
+    height: 56px;
+  }
+
+  img {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+
+    @media screen and (max-width: 1023px) {
+      width: 56px;
+      height: 56px;
+    }
+  }
+}
+
+.activityInfoText {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  h6 {
+    color: black;
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  p {
+    color: $quicksilver;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.04em;
+  }
+}
+
+.activityPrice {
+  color: $darkCharcoal;
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  margin-left: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.activityContainer {
+  padding-bottom: 128px;
+
+  @media screen and (max-width: 1023px) {}
+}
+
+.traitPropertyUl {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.showMoreBtn {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+
+	@include font-h3-mobile;
+	line-height: 26px;
+
+	@media(max-width: 1080px){
+		@include font-h6;
+	}
+}

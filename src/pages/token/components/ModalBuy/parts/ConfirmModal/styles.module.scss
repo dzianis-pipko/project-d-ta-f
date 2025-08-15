@@ -1,0 +1,94 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.wrapper {
+  width: 539px;
+  padding-bottom: 56px;
+
+  @media (max-width: 1023px) {
+    width: 313px;
+    height: 545px;
+    padding: 32px 32px 56px;
+  }
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 34px;
+  color: $darkCharcoal;
+  text-align: center;
+
+  @media (max-width: 1023px) {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.contentWrapper {
+  width: 236px;
+  height: 200px;
+  background: $gray95;
+
+}
+
+.media {
+  max-width: calc(100% - 64px);
+  max-height: calc(100% - 80px);
+}
+
+.tokenName {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px; /* 122.222% */
+  color: $black;
+
+ border-bottom: 1px solid $black;
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+.priceResult, .priceToken {
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 18px;
+  letter-spacing: 1.28px;
+
+  @media (max-width: 1023px) {
+    font-size: 11px;
+    line-height: 18px;letter-spacing: 0.44px;
+  }
+}
+
+.priceResult {
+  color: $darkCharcoal;
+}
+
+.priceToken {
+  color: $darkGrey;
+}
+
+.bottomText {
+  width: 100%;
+  padding-top: 24px;
+
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px;
+  color: $darkCharcoal;
+  text-align: center;
+
+  border-top: 1px solid $gray95;
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}

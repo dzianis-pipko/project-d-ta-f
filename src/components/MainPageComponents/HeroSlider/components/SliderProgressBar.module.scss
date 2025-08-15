@@ -1,0 +1,35 @@
+@import 'src/styles/mixin';
+
+.wrapper {
+	padding: 8px 0;
+	cursor: pointer;
+	margin-right: 12px;
+	transition: all 0.15s ease-in-out 0s;
+	@media (hover: hover) and (pointer: fine) {
+		&:hover {
+			transform: scale(1.05);
+
+			.container {
+				background: #A0A0A0;
+			}
+		}
+	}
+}
+
+.container {
+	background: #D8D8D8;
+	width: 64px;
+	height: 4px;
+	border-radius: 100px;
+	cursor: pointer;
+	overflow: hidden;
+
+	@media (max-width: 1023px) {
+		width: 32px;
+	}
+
+	.progressBar {
+		height: 4px;
+		background: #D23C35;
+	}
+}

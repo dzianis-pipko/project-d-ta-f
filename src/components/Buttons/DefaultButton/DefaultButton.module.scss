@@ -1,0 +1,128 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.button {
+  width: fit-content;
+  font-size: 16px;
+
+  &.lg {
+    padding: 16px 40px;
+    font-size: 16px;
+    border-radius: 100px;
+    @include font-body3;
+
+    @media (max-width: 1023px) {
+      @include font-body3-mobile;
+    }
+  }
+
+  &.md {
+    padding: 7px 24px;
+    font-size: 16px !important;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px; /* 112.5% */
+    letter-spacing: 1.28px;
+    border-radius: 100px;
+    @include font-body3;
+
+    @media (max-width: 1023px){
+      font-size: 11px !important;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 18px; /* 163.636% */
+      letter-spacing: 0.44px;
+    }
+  }
+
+  &.default {
+    color: $darkCharcoal;
+    background-color: $white;
+
+    &:hover {
+      color: $white;
+      background-color: $red;
+    }
+
+  }
+
+  &.grayBlack {
+    color: $black;
+    background-color: $gray95;
+
+    &:hover {
+      color: $white;
+      background-color: $black;
+    }
+  }
+
+  &.redBlack {
+    color: $white;
+    background-color: $red;
+
+    &:hover {
+      color: $white;
+      background-color: $black;
+    }
+  }
+
+  &.transparentRed {
+    color: $black;
+    background-color: transparent;
+    border: 1px solid $gainsboro;
+
+    &:hover {
+      color: $white;
+      background-color: $red;
+      border-color: $red;
+
+      span {
+        color: $white;
+      }
+    }
+  }
+
+  &.transparentWhiteRed {
+    color: $white;
+    background-color: transparent;
+    border: 1px solid $white;
+
+    &:hover {
+      color: $white;
+      background-color: $red;
+      border-color: $red;
+    }
+  }
+
+  &.black {
+    width: 100%;
+    // padding: 12px 24px;
+    padding: 12px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+
+    color: $white;
+
+    background-color: $darkCharcoal;
+    border: 1px solid $darkCharcoal;
+
+    &:hover {
+      color: $white;
+      background-color: $red;
+      border-color: $red;
+    }
+
+    &:disabled {
+      background: $gainsboro;
+      border: none;
+    }
+
+    @media(max-width: 1023px){
+      padding: 6px 0px;
+      height: 30px;
+    }
+
+  }
+}

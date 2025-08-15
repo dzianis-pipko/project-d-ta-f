@@ -1,0 +1,22 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.showMoreBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @include font-h3-mobile;
+    line-height: 26px;
+
+    @media(max-width: 1080px) {
+        @include font-h6;
+    }
+}
+
+.eventCuratorsSelectionTokenCardModItem {
+    & .cotainer {
+        padding: 0;
+    }
+}

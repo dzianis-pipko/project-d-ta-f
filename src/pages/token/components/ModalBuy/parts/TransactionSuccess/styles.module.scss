@@ -1,0 +1,188 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.wrapper {
+  width: 539px;
+  padding-bottom: 56px;
+
+  @media (max-width: 1023px) {
+    width: 100%;
+
+  }
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 34px;
+  color: $darkCharcoal;
+  text-align: center;
+
+  @media (max-width: 1023px) {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.text {
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+  text-align: center;
+
+
+  @media (max-width: 1023px) {
+    width: 100%;
+    font-size: 12px;
+    line-height: 14px;
+  }
+}
+
+.contentBlock {
+  padding-top: 24px;
+  border-top: 1px solid $gray95;
+}
+
+.contentWrapper {
+  width: 236px;
+  min-width: 236px;
+  height: 200px;
+  max-height: 200px;
+
+  background: $gray95;
+}
+
+.media {
+  max-width: calc(100% - 84px);
+  max-height: calc(100% - 112px);
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px; /* 122.222% */
+  color: $black;
+  text-align: center;
+
+  border-bottom: 1px solid $black;
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+.transaction_title {
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 20px; /* 125% */
+  color: $quicksilver;
+  letter-spacing: 0.64px;
+
+  @media (max-width: 1023px) {
+    font-size: 11px;
+    line-height: 14px;
+  }
+}
+
+.transaction_text {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px;
+  color: $black;
+  text-align: right;
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+.share {
+  font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px; /* 130% */
+  color: $darkCharcoal;
+  letter-spacing: 0.8px;
+
+
+  @media (max-width: 1023px) {
+    width: 100%;
+    margin: 0 auto;
+
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.56px;
+  }
+}
+
+.shareIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: auto;
+  height: auto;
+
+  & svg {
+    width: 12.518px;
+    height: 16px;
+    fill: $darkCharcoal;
+
+    @media (max-width: 1023px) {
+      width: 9.388px;
+      height: 12px;
+    }
+  }
+}
+
+.btnBlock {
+  padding-top: 48px;
+  border-top: 1px solid $gray95;
+
+  @media (max-width: 1023px) {
+    margin-top: auto;
+  }
+}
+
+.btnBlack,
+.btnDefault {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  padding: 11px 24px !important;
+
+  font-size: 14px !important;
+  line-height: 16px !important;
+  text-transform: uppercase;
+
+  @media (max-width: 1023px) {
+    padding: 5px 24px !important;
+    font-size: 11px !important;
+    line-height: 18px !important;
+    letter-spacing: 0.44px !important;
+  }
+}
+
+.btnDefault {
+  gap: 10px;
+  border: 1px solid $gray95;
+
+  & svg {
+    width: auto;
+    height: 16px;
+
+    @media (max-width: 1023px) {
+      height: 12px;
+    }
+  }
+}

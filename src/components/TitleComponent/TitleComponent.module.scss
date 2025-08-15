@@ -1,0 +1,22 @@
+@import 'src/styles/colors';
+@import 'src/styles/mixin';
+@import 'src/styles/fonts';
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+
+    .title {
+        @include font-h4;
+        color: $darkCharcoal;
+        text-transform: uppercase;
+        line-height: 18px;
+
+        @media (max-width: 1023px) {
+            @include font-caption-mobile;
+            letter-spacing: 0px;
+        }
+    }
+}

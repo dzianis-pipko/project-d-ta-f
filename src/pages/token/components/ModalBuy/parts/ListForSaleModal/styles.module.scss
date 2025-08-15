@@ -1,0 +1,183 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.wrapper {
+  gap: 32px !important;
+  width: 928px;
+
+  @media (max-width: 1023px) {
+    width: 100%;
+    padding-bottom: 80px;
+  }
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px; /* 122.222% */
+  color: $black;
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+.mediaWrapper {
+  width: 416px;
+  height: 364px;
+  background: $gray95;
+
+  @media (max-width: 1023px) {
+    height: 380px;
+  }
+}
+
+.media {
+  max-width: calc(100% - 84px);
+  max-height: calc(100% - 112px);
+}
+
+.titleInput {
+  margin-bottom: 16px;
+
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px; /* 112.5% */
+  color: $darkCharcoal;
+  text-transform: uppercase;
+  letter-spacing: 1.28px;
+
+  @media (max-width: 1023px) {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.48px;
+  }
+}
+
+.input {
+  height: 38px;
+  margin-bottom: 4px;
+  padding: 10px 12px;
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+
+  background: $white;
+  border: 1px solid $gainsboro;
+  border-radius: 6px;
+
+
+  &::placeholder {
+    color: $gainsboro;
+  }
+}
+
+.textInput {
+  padding-bottom: 32px;
+
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $quicksilver;
+
+  border-bottom: 1px solid $gainsboro;
+
+  @media (max-width: 1023px) {
+    padding-bottom: 24px;
+    font-size: 10px;
+    line-height: 14px;
+  }
+}
+
+.royaltiesTitle {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+
+  & div {
+    height: 17px;
+  }
+}
+
+
+.royaltiesText {
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkGrey;
+
+  & span {
+    display: inline-block;
+    width: 50%;
+
+    &:first-of-type {
+      text-align: left;
+
+    }
+
+    &:last-of-type {
+      text-align: right;
+    }
+  }
+
+  @media (max-width: 1023px) {
+    font-size: 12px;
+    line-height: 14px;
+  }
+}
+
+.checkboxBlock {
+  display: flex;
+  gap: 16px;
+  padding-top: 56px;
+  border-top: 1px solid $gray95;
+
+  @media (max-width: 1023px) {
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 24px;
+  }
+}
+
+.checkboxText {
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+
+  @media (max-width: 1023px) {
+    font-size: 10px;
+    line-height: 14px;
+  }
+}
+
+.link {
+  text-decoration: underline;
+}
+
+.btn {
+  @media (max-width: 1023px) {
+    height: 30px;
+    padding: 6px 16px !important;
+
+    font-size: 11px !important;
+    line-height: 18px !important;
+    letter-spacing: 0.44px !important;
+  }
+}

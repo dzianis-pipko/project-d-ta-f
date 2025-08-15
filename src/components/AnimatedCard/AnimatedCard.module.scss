@@ -1,0 +1,18 @@
+
+.card {
+	flex-shrink: 0;
+	position: relative;
+	overflow: hidden;
+}
+
+.card video {
+	position: absolute;
+	width: 100%;
+	top: 0;
+	left: 0;
+	opacity: 0;
+	display: none;
+	pointer-events: none;
+	will-change: opacity;
+	user-drag: none
+}

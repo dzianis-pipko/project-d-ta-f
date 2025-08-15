@@ -1,0 +1,33 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+
+.benefitCard {
+    span {
+        @include font-h4;
+        line-height: 20px;
+        color: $quicksilver;
+        text-transform: uppercase;
+        transition: all 0.3s ease-in-out;
+
+        @media (max-width: 1023px){
+            @include font-body5;
+            line-height: 14px;
+        }
+    }
+
+    p {
+        @include font-link;
+        color: $darkCharcoal;
+
+        @media (max-width: 1023px){
+            @include font-caption;
+        }
+    }
+
+    &:hover{ 
+        span{
+            color: $red;
+        }
+    }
+}
+

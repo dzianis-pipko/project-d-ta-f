@@ -1,0 +1,49 @@
+@import "src/styles/colors";
+
+.button {
+	font-size: 18px;
+	line-height: 22px;
+	display: flex;
+	align-items: center;
+
+	@media (max-width: 1023px) {
+		font-size: 14px;
+		line-height: 16px;
+	}
+
+	span {
+		display: inline-block;
+		border-bottom: 1px solid;
+	}
+
+	&:hover {
+		span {
+			border-color: #383533;
+		}
+	}
+
+	svg {
+		margin-left: 4px;
+	}
+
+	&.external {
+		svg {
+			transform: scaleX(-1) rotate(180deg);
+		}
+	}
+
+	&.light {
+		color: $white;
+		border-color: $white;
+	}
+
+	&.dark {
+		color: $black;
+		border-color: $black;
+
+		svg > path {
+			fill: $black;
+		}
+	}
+
+}

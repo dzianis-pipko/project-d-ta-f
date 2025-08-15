@@ -1,0 +1,23 @@
+.container {
+	padding-top: 129px;
+	padding-bottom: 129px;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+
+	@media (max-width: 1023px) {
+		padding-top: 113px;
+	}
+}
+
+.row {
+	display: flex;
+	justify-content: space-between;
+	box-sizing: border-box;
+	margin-bottom: 16px;
+}
+
+.list {
+	margin-top: 21px;
+}

@@ -1,0 +1,36 @@
+@import 'src/styles/mixin';
+@import "src/styles/colors";
+@import "src/styles/fonts";
+
+.container {
+	display: flex;
+	gap: 24px;
+
+
+	@media (max-width: 1023px) {
+		flex-direction: column;
+		gap: 12px;
+	}
+}
+
+.connectWalletButton {
+	color: $darkCharcoal;
+	white-space: nowrap;
+	// @include font-h6;
+	@include font-button;
+	text-transform: capitalize;
+
+
+	&.dark {
+		color: $white;
+	}
+
+	&:hover {
+		color: $gainsboro;
+	}
+
+	@media (max-width: 1023px) {
+		display: flex;
+		align-items: center;
+	}
+}

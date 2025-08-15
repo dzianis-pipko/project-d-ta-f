@@ -1,0 +1,71 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.titleWrap {
+	padding-top: 128px;
+	padding-bottom: 128px;
+
+	@media (max-width: 1080px) {
+		padding-top: 80px;
+		padding-bottom: 80px;
+	}
+
+	@media (max-width: 1023px) {
+		padding-top: 80px;
+		padding-bottom: 80px;
+	}
+}
+
+.title {
+	@include font-h1;
+	font-size: 36px;
+	color: $black;
+
+	@media (max-width: 1023px) {
+		@include font-h2-mobile;
+		font-size: 22px;
+	}
+}
+
+.container {
+	padding-top: 129px;
+	padding-bottom: 129px;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+
+	@media (max-width: 1080px) {
+		padding-top: 80px;
+		padding-bottom: 80px;
+	}
+
+	@media (max-width: 1023px) {
+		// padding-top: 113px;
+	}
+}
+
+.row {
+	display: flex;
+	justify-content: space-between;
+	box-sizing: border-box;
+	margin-bottom: 16px;
+}
+
+.list {
+	margin-top: 21px;
+}
+
+.showMoreBtn {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+
+	@include font-h3-mobile;
+	line-height: 26px;
+
+	@media(max-width: 1080px){
+		@include font-h6;
+	}
+}

@@ -1,0 +1,95 @@
+@import 'src/styles/colors';
+
+.creatorBadge {
+	background: #0D0D0D;
+	border: 1px solid rgba(0, 0, 0, 0.02);
+	backdrop-filter: blur(5px);
+	border-radius: 100px;
+	display: flex;
+	flex-shrink: 0;
+	padding: 7px 8px 7px 20px;
+	align-items: center;
+	cursor: pointer;
+
+	&:last-child {
+		margin-right: 0;
+	}
+
+	.creatorTitle, .creatorName {
+		font-size: 16px;
+		line-height: 16px;
+		color: $white;
+		white-space: nowrap;
+
+		@media (max-width: 1023px) {
+			font-size: 13px;
+			line-height: 13px;
+		}
+	}
+
+	.creatorTitle {
+		margin-bottom: 2px;
+		font-size: 15px;
+		line-height: 16px;
+		font-weight: bold;
+
+		@media (max-width: 1023px) {
+			font-size: 13px;
+			line-height: 13px;
+		}
+	}
+
+	& > img {
+		border: 1px solid transparent;
+		clip-path: inset(0px) !important;
+		object-fit: cover;
+	}
+
+	& > img, & > svg {
+		margin-left: 8px;
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+
+		@media (max-width: 1023px) {
+			width: 28px;
+			height: 28px;
+		}
+	}
+
+	& > div {
+		display: flex;
+		flex-direction: column;
+	}
+
+	&.dark {
+
+	}
+
+	&.light {
+		background: $white;
+		border-radius: 100px;
+		padding: 7px 8px 7px 20px;
+		align-items: center;
+		cursor: pointer;
+		border-color: $black;
+
+		& > img {
+			border-color: $black;
+		}
+
+		& > svg {
+			circle {
+				fill: $black;
+			}
+
+			path {
+				fill: white;
+			}
+		}
+
+		.creatorTitle, .creatorName {
+			color: $black;
+		}
+	}
+}

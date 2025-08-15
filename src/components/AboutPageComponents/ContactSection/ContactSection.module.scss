@@ -1,0 +1,248 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+
+.container {
+    padding-top: 160px;
+    padding-bottom: 160px;
+    width: 100%;
+    background: $gray95;
+
+    @media (max-width: 1023px) {
+        padding-top: 0px;
+
+        // padding-bottom: 80px;
+        padding-bottom: 0px;
+        background: $white;
+    }
+
+    // @media (max-width: 1200px) {
+    // }
+
+    // @media (max-width: 720px) {
+    // }
+
+    .content {
+        width: 100%;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 64px;
+
+        @media (max-width: 1023px) {
+            grid-template-columns: repeat(1, 1fr);
+            padding: 80px 20px;
+            background: $gray95;
+            gap: 32px;
+        }
+
+        &__left {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+
+            h3 {
+                @include font-h3;
+                color: $black;
+                font-size: 30px;
+
+                @media (max-width: 1023px) {
+                    @include font-h3-mobile;
+                }
+            }
+
+            p {
+                @include font-h3-mobile;
+                color: $darkCharcoal;
+                font-size: 24px;
+                line-height: 28px;
+                letter-spacing: 0rem;
+
+                @media (max-width: 1023px) {
+                    @include font-body;
+                    line-height: 22px;
+                }
+            }
+
+            p.textfooter {
+                @include font-link;
+                color: $darkCharcoal;
+
+                @media (max-width: 1023px) {
+                    @include font-body2;
+                }
+            }
+
+            span {
+                @include font-body;
+                line-height: 18px;
+                color: $quicksilver;
+                text-transform: uppercase;
+
+                @media (max-width: 1023px) {
+                    @include font-body2-mobile;
+                    line-height: 14px;
+                }
+            }
+
+            a {
+                @include font-link;
+
+                @media (max-width: 1023px) {
+                    @include font-h6-mobile;
+                    font-size: 14px;
+                }
+            }
+
+
+        }
+
+        &__rightForm {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+
+            label {
+                @include font-body2;
+                color: $darkCharcoal;
+                font-size: 16px;
+
+                @media (max-width: 1023px) {
+                    @include font-body2-mobile;
+                    line-height: 14px;
+                }
+            }
+
+            input {
+                width: 100%;
+                border: 1px solid $gainsboro;
+                border-radius: 6px;
+                padding: 8px 12px;
+                height: 40px;
+                background: $white;
+                color: $darkCharcoal;
+                @include font-body2;
+                font-size: 16px;
+                font-family: var(--font-regular);
+
+                &::placeholder {
+                    color: $gainsboro;
+                    @include font-body2;
+
+                    @media (max-width: 1023px) {
+                        font-size: 12px;
+                        line-height: 14px;
+                    }
+                }
+
+                &:focus {
+                    outline: none;
+                }
+
+                @media (max-width: 1023px) {
+                    @include font-body2-mobile;
+                    line-height: 14px;
+                }
+            }
+
+            input.errorInput {
+                border: 1px solid $red;
+            }
+
+            textarea {
+                width: 100%;
+                border: 1px solid $gainsboro;
+                border-radius: 6px;
+                padding: 8px 12px;
+                height: 80px;
+                background: $white;
+                color: $darkCharcoal;
+                @include font-body2;
+                font-family: var(--font-regular);
+
+                &::placeholder {
+                    color: $gainsboro;
+                    @include font-body2;
+                }
+
+                &:focus {
+                    outline: none;
+                }
+
+                @media (max-width: 1023px) {
+                    @include font-body2-mobile;
+                    line-height: 14px;
+                }
+            }
+
+            textarea.errorInput {
+                border: 1px solid $red;
+            }
+
+            .sendButton {
+                height: 50px;
+                padding: 8px 40px;
+                @include font-button;
+                text-transform: uppercase;
+                color: $white;
+                background-color: $red;
+                border-radius: 100px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                &:hover {
+                    background-color: $black
+                }
+
+                @media (max-width: 1023px) {
+                    font-size: 11px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 18px;
+                    /* 163.636% */
+                    letter-spacing: 0.44px;
+
+                    padding: 12px 24px;
+                    width: 100%;
+                }
+            }
+
+            .errorMessage {
+                color: $red;
+                @include font-body2;
+
+                @media (max-width: 1023px) {
+                    @include font-body2-mobile;
+                    line-height: 14px;
+                }
+            }
+        }
+
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #4caf50;
+            color: white;
+            @include font-body2;
+            padding: 10px 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        .errorNotification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            // background-color: #4caf50;
+            color: white;
+            @include font-body2;
+            padding: 10px 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            background-color: #D23C35;
+        }
+    }
+}

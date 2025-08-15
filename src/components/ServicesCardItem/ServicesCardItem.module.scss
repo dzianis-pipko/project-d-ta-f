@@ -1,0 +1,27 @@
+@import 'src/styles/fonts';
+@import 'src/styles/colors';
+
+.cardItem {
+  position: relative;
+
+  span {
+    @include font-body3;
+    line-height: 16px; /* 133.333% */
+    letter-spacing: 0.96px;
+    color: $quicksilver;
+    text-transform: uppercase;
+
+    @media (max-width: 1023px) {
+      @include font-body3-mobile;
+    }
+  }
+  p {
+    @include font-h4;
+    line-height: 20px;
+    font-size: 18px;
+
+    @media (max-width: 1023px) {
+      @include font-caption;
+    }
+  }
+}

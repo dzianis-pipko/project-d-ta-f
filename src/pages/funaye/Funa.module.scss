@@ -1,0 +1,391 @@
+
+.container {
+	display: flex;
+	flex-direction: column;
+	color: #FFFFFF;
+
+	.smallText {
+		font-size: 18px;
+		font-style: normal;
+		font-weight: 600;
+		line-height: 25px; /* 138.889% */
+		color: rgba(255, 255, 255, 0.6);
+
+		@media (max-width: 1023px) {
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 600;
+			line-height: 25px; /* 138.889% */
+		}
+	}
+
+	.header {
+		display: flex;
+		align-items: flex-end;
+		padding-bottom: 32px;
+		margin-bottom: 48px;
+
+		@media (max-width: 1023px) {
+			flex-direction: column;
+			align-items: flex-start;
+			padding-bottom: 27px;
+		}
+
+		.headerLeft {
+			width: 50%;
+			display: flex;
+			flex-direction: column;
+			gap: 7px;
+
+			.headerTitle {
+				font-size: 64px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 61px; /* 95.313% */
+				letter-spacing: -1.28px;
+
+				@media (max-width: 1023px) {
+					font-size: 48px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 61px; /* 127.083% */
+					letter-spacing: -0.96px;
+					width: 100%;
+					word-break: normal;
+				}
+			}
+		}
+
+		.headerRight {
+			flex: 1;
+			max-width: 740px;
+			margin-left: auto;
+
+			@media (max-width: 1023px) {
+				margin-left: 0;
+			}
+
+			.headerText {
+				font-size: 18px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 24px; /* 133.333% */
+				letter-spacing: -0.36px;
+
+				@media (max-width: 1023px) {
+					font-size: 15px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 18px; /* 120% */
+					letter-spacing: -0.3px;
+				}
+			}
+		}
+	}
+}
+
+.curatorsNote {
+	display: flex;
+	flex-direction: column;
+	max-width: 584px;
+	gap: 24px;
+	margin-bottom: 64px;
+
+	@media (max-width: 1023px) {
+		gap: 11px;
+		margin-bottom: 64px;
+	}
+
+	p {
+		white-space: pre-line;
+		font-size: 16px;
+		font-style: normal;
+		font-weight: 400;
+		line-height: 24px; /* 150% */
+		letter-spacing: -0.32px;
+
+		@media (max-width: 1023px) {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 24px; /* 150% */
+			letter-spacing: -0.32px;
+		}
+	}
+}
+
+.bio {
+	display: flex;
+	gap: 46px;
+	border: 1px solid #FFFFFF;
+
+	@media (max-width: 1023px) {
+		flex-direction: column;
+		gap: 24px;
+		margin-bottom: 40px;
+	}
+
+	.bioLeft {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 50%;
+		@media (max-width: 1023px) {
+			width: 100%;
+		}
+
+		img {
+			max-width: 368px;
+			margin-top: 30px;
+			margin-bottom: 52px;
+			@media (max-width: 1023px) {
+				width: 100%;
+				margin: 0;
+			}
+		}
+	}
+
+	.bioRight {
+		width: 50%;
+		padding: 40px;
+		@media (max-width: 1023px) {
+			padding: 24px;
+			width: 100%;
+		}
+
+		.bioText {
+			margin-top: 29px;
+		}
+
+		.bioText, a {
+			font-size: 16px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 24px; /* 150% */
+			letter-spacing: -0.32px;
+			white-space: pre-line;
+		}
+
+		a {
+			text-decoration: underline;
+			display: block;
+		}
+	}
+
+}
+
+.items {
+	display: flex;
+	flex-direction: column;
+	gap: 64px;
+}
+
+.item {
+	border: 1px solid #FFFFFF;
+	margin-bottom: 80px;
+
+	@media (max-width: 1023px) {
+		border: none;
+		margin-bottom: 41px;
+
+	}
+
+	.itemContent {
+		display: flex;
+		padding: 40px;
+		border-top: 1px solid #FFFFFF;
+
+		@media (max-width: 1023px) {
+			border: none;
+			padding: 10px 0 20px 0;
+			flex-direction: column;
+			gap: 20px;
+		}
+	}
+
+	.textContainer {
+
+		.itemName {
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 600;
+			line-height: 25px; /* 138.889% */
+			display: block;
+
+			@media (max-width: 1023px) {
+				font-size: 18px;
+				font-style: normal;
+				font-weight: 600;
+				line-height: 25px; /* 138.889% */
+			}
+		}
+
+		.itemDescription {
+			margin-top: 8px;
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 25px; /* 138.889% */
+			white-space: pre-line;
+
+			@media (max-width: 1023px) {
+				margin-top: 11px;
+				font-size: 18px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 25px; /* 138.889% */
+			}
+		}
+	}
+
+	.video {
+		position: relative;
+		width: 100%;
+		height: auto !important;
+
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+
+		video {
+			width: 100%;
+			object-fit: cover;
+			position: absolute;
+			inset: 0;
+		}
+	}
+}
+
+.modalButton {
+	padding: 16px;
+	width: 100%;
+	background: #FFFFFF;
+	color: #000000;
+	max-width: 308px;
+	margin-left: auto;
+	font-size: 21px;
+	font-style: normal;
+	font-weight: 600;
+	line-height: 20px; /* 95.238% */
+
+	@media (max-width: 1023px) {
+		margin-top: 24px;
+	}
+
+}
+
+.modalWrapper {
+	position: fixed;
+	inset: 0;
+	z-index: 1111;
+	background: rgba(255, 255, 255, 0.2);
+	backdrop-filter: blur(10px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.modal {
+	background: #FFFFFF;
+	box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+	border-radius: 24px;
+	margin: 24px;
+	position: relative;
+	text-align: center;
+	padding: 66px 32px 32px;
+	width: 540px;
+	max-width: 100%;
+
+	@media (max-width: 1023px) {
+		padding: 40px 23px 26px;
+		width: 100%;
+	}
+
+	.closeButton {
+		position: absolute;
+		top: 16px;
+		right: 16px;
+		background: #000000;
+		border-radius: 50%;
+		width: 28px;
+		height: 28px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+
+		svg > path {
+			fill: #FFFFFF;
+		}
+	}
+
+	.modalHeading {
+		margin-bottom: 16px;
+		font-size: 32px;
+		line-height: 65px;
+		font-family: "Romana BT";
+
+		@media (max-width: 1023px) {
+			font-size: 24px;
+			line-height: 29px;
+		}
+	}
+
+	.form {
+		input {
+			width: 100%;
+			border: 1px solid #000;
+			padding: 0 10px;
+			height: 51px;
+			background: transparent;
+			color: #000;
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 20px; /* 111.111% */
+			&:focus {
+				outline: none;
+			}
+
+			&:first-of-type {
+				margin-bottom: 8px;
+			}
+		}
+
+		.modalButton1 {
+			margin-top: 11px;
+			width: 100%;
+			padding: 16px;
+			background: #000;
+			color: #fff;
+			height: 51px;
+			font-size: 18px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 20px; /* 111.111% */
+		}
+	}
+
+	.modalButton {
+		font-size: 18px;
+		line-height: 20px;
+		padding: 16px;
+		width: 100%;
+		font-weight: bold;
+		border: 1px solid #000000;
+		margin-top: 0;
+
+		&:first-of-type {
+			margin-top: 32px;
+			margin-bottom: 8px;
+			background: #000000;
+			color: #FFFFFF;
+
+			@media (max-width: 1023px) {
+				margin-top: 24px;
+			}
+		}
+	}
+}

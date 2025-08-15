@@ -1,0 +1,142 @@
+@import "src/styles/fonts";
+@import "src/styles/colors";
+
+.container {
+  padding-top: 160px;
+  padding-bottom: 160px;
+  width: 100%;
+  background: $gray95;
+
+  @media (max-width: 1023px) {
+    padding-top: 80px;
+    padding-bottom: 0px;
+    background: none;
+  }
+
+  .content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    @media (max-width: 1024px) {
+      background: $gray95;
+	  padding: 64px 24px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+
+      @media (max-width: 1023px) {
+        margin-bottom: 16px;
+      }
+
+      .title {
+        @include font-h6;
+        color: $darkCharcoal;
+        text-transform: uppercase;
+        font-size: 16px;
+        letter-spacing: 0.08rem;
+        line-height: 18px;
+
+        @media (max-width: 1023px) {
+          @include font-h6-mobile;
+        }
+      }
+    }
+
+    .subHeading {
+      display: flex;
+      flex-direction: column;
+      max-width: 477px;
+      margin-bottom: 76px;
+
+      @media (max-width: 1023px) {
+        margin-bottom: 32px;
+      }
+
+      .subHeadingTitle {
+        color: $darkCharcoal;
+        @include font-h2;
+        margin-bottom: 16px;
+        font-size: 30px;
+
+        @media (max-width: 1023px) {
+          @include font-h2-mobile;
+        }
+      }
+
+      .subHeadingText {
+        color: $darkGrey;
+        @include font-body;
+        font-size: 18px;
+        line-height: 22px;
+
+        @media (max-width: 1023px) {
+          @include font-body2-mobile;
+        }
+      }
+    }
+
+    .blocks {
+      display: flex;
+      gap: 24px;
+
+      @media (max-width: 720px) {
+        flex-direction: column;
+        row-gap: 48px;
+      }
+
+      .blocksPart {
+        display: flex;
+        gap: 24px;
+        width: 100%;
+        justify-content: space-between;
+
+        @media (max-width: 1200px) {
+          flex-direction: column;
+          row-gap: 64px;
+        }
+
+        @media (max-width: 720px) {
+          row-gap: 48px;
+        }
+
+        .advantage {
+          display: flex;
+          flex-direction: column;
+
+          svg{
+            margin-left: 5px;
+          }
+
+          .advantageTitle {
+            margin-top: 24px;
+            margin-bottom: 16px;
+            color: $darkCharcoal;
+            @include font-h5;
+            font-size: 16px;
+
+            @media (max-width: 1023px) {
+              @include font-h5-mobile;
+            }
+          }
+
+          .advantageText {
+            @include font-body2;
+            color: $darkGrey;
+            max-width: 326px;
+            font-size: 16px;
+
+            @media (max-width: 1023px) {
+              max-width: 254px;
+              @include font-body2-mobile;
+            }
+          }
+        }
+      }
+    }
+  }
+}

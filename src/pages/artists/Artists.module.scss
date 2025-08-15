@@ -1,0 +1,182 @@
+@import 'src/styles/mixin';
+
+.tabsContainer {
+  position: unset !important;
+}
+
+.artists {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 128px;
+  row-gap: 64px;
+  padding-bottom: 112px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.artist {
+  display: flex;
+  width: calc(25% - 103px);
+}
+
+.input {
+}
+
+.title {
+  font-weight: 500;
+  font-size: 36px;
+  letter-spacing: 0.01rem;
+  line-height: 40px;
+  padding: 104px 0 64px;
+}
+
+.headWrapper {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 64px;
+  padding-bottom: 40px;
+
+  @media screen and (max-width: 996px) {
+    gap: 32px;
+  }
+
+  .input {
+    display: flex;
+    background-color: white;
+    border: 1px solid #d8d8d8;
+    border-radius: 100px;
+    max-width: 248px;
+    width: 100%;
+    height: 34px;
+    padding: 8px 16px;
+    gap: 9px;
+
+    input {
+      border-radius: unset;
+      background-color: unset;
+      width: 100%;
+      height: 100%;
+      border: 0px;
+      font-size: 16px;
+
+      &::placeholder {
+        color: #a0a0a0;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 18px;
+      }
+    }
+  }
+}
+
+.head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+
+  &:hover {
+    color: #747474;
+    .icon {
+      color: #747474;
+    }
+  }
+}
+
+.inputButton {
+  pointer-events: none;
+}
+
+.headMobile {
+  display: none;
+  gap: 8px;
+  align-items: center;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  padding-bottom: 80px;
+}
+
+.switch {
+  display: none !important;
+}
+
+@media screen and (max-width: 1200px) {
+  .artists {
+    gap: 64px;
+  }
+
+  .artist {
+    display: flex;
+    width: calc(25% - 48px);
+  }
+
+  .artistsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 32px;
+    column-gap: 16px;
+    padding-bottom: 80px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #d8d8d8;
+  }
+}
+
+@media screen and (max-width: 996px) {
+  .artist {
+    display: flex;
+    width: 100%;
+  }
+
+  .switch {
+    display: flex !important;
+  }
+
+  .artistGrid {
+    display: flex;
+    width: calc(50% - 8px);
+  }
+
+  .head {
+    display: none;
+  }
+
+  .headMobile {
+    display: flex;
+  }
+
+  .input {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .title {
+    padding-top: 80px;
+    padding-bottom: 16px;
+  }
+
+  .headWrapper {
+    padding-top: 32px;
+    padding-bottom: 6px;
+  }
+
+  .artists {
+    padding-bottom: 80px;
+    border-bottom: 1px solid #d8d8d8;
+  }
+}
+
+.switch {
+  display: flex;
+  gap: 8px;
+}
+
+.active {
+  color: #333333;
+}
+
+.noActive {
+  color: #a0a0a0;
+}

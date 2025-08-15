@@ -1,0 +1,186 @@
+@import 'src/styles/colors';
+@import 'src/styles/fonts';
+
+.wrapper {
+
+  @media (max-width: 1023px) {
+    padding-bottom: 56px;
+  }
+}
+
+.imgBlock {
+  width: 416px;
+  height: 400px;
+  background: $gray95;
+
+  @media (max-width: 1023px) {
+    width: 345px;
+    height: 352px;
+  }
+}
+
+.media {
+  max-width: calc(100% - 84px);
+  max-height: calc(100% - 112px);
+}
+
+.descriptionBlock {
+  width: 100%;
+  padding-bottom: 32px;
+  border-bottom: 1px solid $gray95;
+
+  &:last-of-type {
+    padding: 32px 0 0;
+    border: none;
+
+    @media (max-width: 1023px) {
+      margin-top: auto;
+      padding-top: 24px;
+    }
+  }
+
+  @media (max-width: 1023px) {
+    padding-bottom: 24px;
+  }
+}
+
+.tokenName {
+  font-family: Soehne, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px;
+  color: $black;
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+.priceResult, .priceToken {
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 18px;
+  letter-spacing: 1.28px;
+}
+
+.priceResult {
+  color: $darkCharcoal;
+}
+
+.priceToken {
+  color: $darkGrey;
+}
+
+.priceError {
+  font-family: Soehne, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $red;
+}
+
+.methodTitle {
+  padding-bottom: 8px;
+
+  font-family: Soehne, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px; /* 112.5% */
+  text-transform: uppercase;
+  letter-spacing: 1.28px;
+
+  @media (max-width: 1023px) {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.48px;
+  }
+}
+
+.methodText {
+  font-family: Soehne, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 22px;
+  color: $black;
+
+  &__noCheked {
+    color: $quicksilver;
+  }
+
+  @media (max-width: 1023px) {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+.checkboxBlock {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  &_singIn {
+    margin-top: 44px;
+  }
+
+  @media (max-width: 1030px) {
+    gap: 8px;
+    width: 100%;
+    margin-top: auto;
+  }
+}
+
+.checkbox {
+  @media (max-width: 1030px) {
+    transform-origin: center center;
+    transform: scale(0.75);
+  }
+}
+
+.checkboxText {
+  font-family: Soehne, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  color: $darkCharcoal;
+  text-align: start;
+  text-wrap: nowrap;
+
+  @media (max-width: 1030px) {
+    font-size: 10px;
+    line-height: 14px;
+
+  }
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 42px;
+
+  line-height: 16px !important;
+  text-transform: uppercase;
+
+  @media (max-width: 1023px) {
+    height: 30px;
+    padding: 6px 16px !important;
+
+    font-size: 11px !important;
+    line-height: 18px !important;
+    letter-spacing: 0.44px !important;
+  }
+}
+
+.link {
+  text-decoration: underline;
+}

@@ -1,0 +1,47 @@
+@import "src/styles/colors";
+@import "src/styles/mixin";
+@import "src/styles/fonts";
+
+.infoItem {
+    h4 {
+        @include font-h4;
+
+        line-height: 20px;
+        color: $quicksilver;
+        text-transform: uppercase;
+
+        @media(max-width: 1023px) {
+            @include font-body5;
+
+            line-height: 14px;
+        }
+    }
+
+    p {
+        @include font-link;
+
+        width: 247px;
+        color: $black;
+        white-space:pre-line;
+
+        @media(max-width: 1023px){
+            min-width: 225px;
+            max-width: 225px;
+            @include font-caption;
+        }
+    }
+    .link {
+        @include font-link;
+
+        width: 247px;
+        color: $black;
+
+        @media(max-width: 1023px){
+            min-width: 225px;
+            max-width: 225px;
+        }
+    }
+    .linkLine {
+        text-decoration: underline;
+    }
+}

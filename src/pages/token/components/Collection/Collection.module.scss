@@ -1,0 +1,291 @@
+@import 'src/styles/colors';
+@import "src/styles/mixin";
+@import "src/styles/fonts";
+
+.container {
+  width: 100%;
+  margin-top: 128px;
+  padding-bottom: 128px;
+
+  @media (max-width: 1023px) {
+    margin-top: 80px;
+    padding-bottom: 0px;
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+
+    @media (max-width: 1023px) {
+      margin-bottom: 16px;
+    }
+
+    .title {
+      font-size: 16px;
+      letter-spacing: 0.08rem;
+      line-height: 18px;
+      color: $darkCharcoal;
+      text-transform: uppercase;
+
+      @media (max-width: 1023px) {
+        @include font-h6-mobile;
+      }
+    }
+    .titleArtwork {
+      font-size: 16px;
+      letter-spacing: 0.08rem;
+      line-height: 18px;
+      color: $darkCharcoal;
+      text-transform: uppercase;
+
+      @media (max-width: 1023px) {
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 18px; /* 112.5% */
+        letter-spacing: 1.28px;
+        text-transform: uppercase;
+      }
+    }
+  }
+
+  .tokenContainer {
+    display: flex;
+    margin: 0 -12px;
+    position: relative;
+
+    :global(.alice-carousel__stage-item) {
+      padding: 0px 12px;
+      @media (min-width: 1200px) {
+        width: 25% !important;
+      }
+      @media (max-width: 1199px) {
+        width: calc(100% / 3) !important;
+      }
+      @media (max-width: 1023px) {
+        width: 50% !important;
+      }
+
+      @media (max-width: 619px) {
+        width: 100% !important;
+      }
+    }
+
+    .prevButton,
+    .nextButton {
+      position: absolute;
+      top: 176px;
+      z-index: 1;
+      background-color: $white;
+      border-radius: 50%;
+      box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.03),
+        0px 12px 16px -4px rgba(0, 0, 0, 0.08);
+
+      height: 40px;
+      width: 40px;
+    }
+
+    .prevButton {
+      position: absolute;
+      left: 0px;
+      transform: rotate(180deg);
+    }
+
+    .nextButton {
+      right: 0px;
+    }
+  }
+
+  .interactiveContainer {
+    margin-top: 80px;
+
+    @media (max-width: 1023px) {
+      margin-top: 32px;
+    }
+
+    .frame {
+      position: relative;
+      width: 100%;
+      padding: 56px;
+      background: $gray95;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+
+      @media (max-width: 1023px) {
+        padding: 0;
+      }
+
+      .badgeContainer {
+        position: absolute;
+        left: 16px;
+        top: 16px;
+      }
+
+      .buttonContainer {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .smallBtn {
+          padding: 4px 7px;
+          border-radius: 100px;
+          background-color: $white;
+          cursor: pointer;
+        }
+      }
+
+      .interactiveImage {
+        width: 100%;
+        @media (max-width: 1023px) {
+          height: 400px;
+        }
+
+        img {
+          object-fit: cover;
+          width: 100%;
+          aspect-ratio: inherit;
+        }
+      }
+    }
+
+    .info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      @media (max-width: 1023px) {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .infoLeft {
+        display: flex;
+        flex-direction: column;
+
+        .artist {
+          @include font-h4;
+          color: $black;
+        }
+
+        .tokenName {
+          @include font-body2;
+          color: $darkGrey;
+          margin-bottom: 16px;
+          @media (max-width: 1023px) {
+            margin-bottom: 6px;
+          }
+        }
+      }
+
+      .infoRight {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        @media (max-width: 1023px) {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .tokenPrice {
+          color: $darkGrey;
+          @include font-body3;
+
+          span {
+            color: $darkCharcoal;
+          }
+        }
+      }
+    }
+  }
+
+  .buttonText {
+    display: flex;
+    gap: 8px;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px !important; /* 114.286% */
+    letter-spacing: 1.12px;
+    text-transform: uppercase;
+
+    @media (max-width: 1023px) {
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 16px; /* 114.286% */
+      letter-spacing: 1.12px;
+      text-transform: uppercase;
+    }
+  }
+
+  :global(.alice-carousel__prev-btn) {
+    display: block;
+    padding: 0 !important;
+  }
+
+  :global(.alice-carousel__next-btn) {
+    display: block;
+    padding: 0 !important;
+  }
+}
+
+// .mobileContainer {
+//   display: flex;
+//   flex-wrap: wrap;
+//   column-gap: 16px;
+//   row-gap: 40px;
+// }
+.mobileContainer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  row-gap: 64px;
+  column-gap: 24px;
+
+  @media (max-width: 1280px) {
+    column-gap: 16px;
+  }
+
+  li {
+    width: calc(25% - 18px);
+
+    @media (max-width: 1280px) {
+      width: calc(33% - 10px);
+    }
+
+    @media screen and (max-width: 1024px) {
+      width: 100%;
+    }
+  }
+}
+
+// .mobileSection {
+//   display: flex;
+//   overflow: hidden;
+//   width: calc(50% - 8px);
+// }
+.mobileSection {
+  display: flex;
+}
+
+.button {
+  padding: 6px 16px !important;
+  border-radius: 100px;
+  background-color: $gray95;
+  color: $black;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 4%;
+
+  &:hover {
+    color: $white;
+    background-color: $black;
+  }
+}

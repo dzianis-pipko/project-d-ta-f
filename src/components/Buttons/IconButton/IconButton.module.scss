@@ -1,0 +1,15 @@
+@import "src/styles/colors";
+@import "src/styles/fonts";
+@import "src/styles/mixin";
+
+.button {
+    svg {
+        fill: $quicksilver;
+        transition: all .2s ease-in-out;
+    }
+
+    &.active svg {
+        fill: $darkCharcoal;
+        transition: all .2s ease-in-out;
+    }
+}

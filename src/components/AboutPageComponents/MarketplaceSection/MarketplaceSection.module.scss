@@ -1,0 +1,97 @@
+@import "src/styles/colors";
+
+.gridImageBox {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: $white;
+    position: relative;
+
+    &:hover {
+        .gridImage {
+            opacity: 1;
+            transition: all 0.4s ease-in-out;
+        }
+    }
+}
+
+.gridImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+    transform: scale(1.1);
+}
+
+.gridImage.active {
+    opacity: 1;
+}
+
+.gridContentBox {
+    background: $white;
+
+    @media (max-width: 1280px) {
+        padding: 0 64px;
+    }
+
+    @media (max-width: 1024px) {
+        padding: 0 32px;
+    }
+
+
+    .marcetplaceTitle {
+        margin-bottom: 32px;
+        font-size: 36px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 40px;
+        letter-spacing: 0.01rem;
+        text-align: center;
+
+        @media (max-width: 1024px) {
+            display: none;
+            font-size: 22px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 28px;
+            /* 127.273% */
+        }
+    }
+
+    .marcetplaceTitleMobile {
+        display: none;
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 28px;
+        /* 127.273% */
+
+
+        @media (max-width: 1024px) {
+            display: flex;
+            text-align: center;
+            padding-bottom: 32px;
+        }
+    }
+
+    .marcetplaceDesc {
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;
+        /* 140% */
+        text-align: center;
+        letter-spacing: 0rem;
+        color: #666;
+
+        @media (max-width: 1024px) {
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 18px;
+            /* 128.571% */
+        }
+    }
+}
